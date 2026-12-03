@@ -1,0 +1,615 @@
+[
+  {
+    "id": "7e18f39d-bfc7-43c1-871c-53af031f918e",
+    "ownerId": "sender01",
+    "name": "ai cie 2.pdf",
+    "storedName": "41266f42-6dd4-4cb8-be1e-de09c0b65bfb.bin",
+    "size": 295355,
+    "encryptedSize": 295371,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "integrityAlgorithm": "SHA-256",
+      "sha256": "4c0d3bf3232fc97ea02c6e083d81d492b89b73e0dec9c80925d5bf81ccf21ab5",
+      "kemCiphertext": "0IH3deYPslnSn+2fX2lp17e4up7qyC3Ca5mEjiWGEdfQ92oE8+QG01n0ZG8QF30XcDQJte4EQBcS6ICxziugI52TfpjuAkVa1FU3bXvsMg7Pyaji+kh8ZH512B37PbKhOgwigxnE69eEOdGx3rBSxpFLzEX+7bmXoVPAFwingkmm4WCyn00+K92dfwL8FCOiwfuxSoTrHL6x857OmryMmK6vVBmWgMak5V7dWjKhXkKR0kK26AyrgO8CXOaJnhXOKyF6lEZkzL1YwoBDVS7CBMSlqmBPjFLmfU31HTEE/oQKTB7Wr+KVc4coHA+5WHNZmeBpNlma/2qp6n+AHeybGBGvnS6Wb5dg+uiKSxcP31p63YLS7aacGVdSFcFJHTkbthXyaO18QWeTKO1AInOZyWEP8yg+qNqzd0pf9btMx+RY4sJwh/eQWP+wdbfcDcaiPAPLb/0p5Qnd0LXoVJD1Wkq3SL0yh7sPyEuW4VUb/yvOTHG1oyophyB0q/UhocUcCgiwSgaPLICrjwDyJFSRIAaSyvhthrdUVEwy9JDXZVcUFEBvzFbzWrV/OE2Omf0BFQJA5MiiosHaCx0xXdbax1omsZfxRtJNDDof+I8bfAktpAQGWahHYCnLc+ICLRi0qZJsdY3pUOXk3h5MBWiQSxQFuO8B8qblh0FcXBx5owu7OywEIwwcmIsGCt/gWSNBoyW4UPH38iAhdEmzEIbTUMnQ09YzLa/KkV28XGaowVxaOgyYJ5ksRNclRA+qQBouWvqRnhZfT4l9/tvaKAV4VC5/UZr1/eeAA+U6fP8aY1jT7lG3NHRoz6lbBI++Ob7pqlEgcdqnaYQxKpYnyjwYBQZxphR5pRZwIIEcgDvW4aqys1SVuCROLSXyz7wPipX2h+dDhjgXEmMQYkkjHmdf64VIueOYWBhqOBNFks2ouzWYhfgXSn4Tai4poQQRcHzvsnY49m4R7FdlTWs2IxMmoIXK16JkBOYIXBkAGf4d/CkD5+uF3teXQOA46fZAHrSdFizsllEMYKeW/dvC9OQ5kfI5ylns0T80z8lToMzBYFbPaoU0jCI7CjKDTNUon66PsWOEqyvynA6FfgnvIJKqqE69TBTjM3x7qYTLjGrmKYvjiafV/Nbcbl9/0RU6JlTv08AYW4tcAfXyKMyBXXKLMvgj3CJ+nF/Tomg5HUJWZ9UuvqcAO5HtE3U2tENUoqKW+XoYuND5eQvaN5oUwJSjcxLIPqVssPN9shKrIjSU9WgAX89O/3KCxNuTD4o4i2pqOcLxrypBXSw3ZMKcyZRUQMoEcYCn+YIOHz5Jm13J24gnb51bPhWnkP1aHAJhxwUrENlwMpF2Ng66z5pWi07ntJbg/bADPoPW9X0tcETQxAGWuGqfOnc/UVuK2jpT42uAmYvmkyE+wHmR//W+5hzofQJPVJ9H9Xp4bSUX36zgpro=",
+      "salt": "dMRGKG1D9B/UqADgS/qmEg==",
+      "iv": "k+yGxPhOLKOy0mcN",
+      "originalName": "ai cie 2.pdf",
+      "mimeType": "application/pdf",
+      "recipientId": "recipient01"
+    },
+    "shared": true,
+    "recipientId": "recipient01",
+    "uploadedAt": "2026-12-03T16:38:49.447Z"
+  },
+  {
+    "id": "ae0f3896-26a5-4142-b9bd-fe38ec1ef5ba",
+    "ownerId": "sender01",
+    "name": "ai cie 2.pdf",
+    "storedName": "1543d030-d280-45e4-90bf-a8b1824a11f5.bin",
+    "size": 295355,
+    "encryptedSize": 295371,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "integrityAlgorithm": "SHA-256",
+      "sha256": "4c0d3bf3232fc97ea02c6e083d81d492b89b73e0dec9c80925d5bf81ccf21ab5",
+      "kemCiphertext": "nhczAgCzCnsuYuWLFJHexrkXWlqHQiTJBHpiVzehrmABSRLP5xD+6Ax6T2yEaYZCpwcnBRNRt30XEViBTCMAT/8XIOrCezJ5aABwppkqzQ4A3uyPpyYIsh4WuF7eOpvwNNqOYrzOTRsVOx9MPN88ojZfqJ1CBvB30jbdC5Zrjn9DWGsHuNHnwFCSctlkY2X95rKa3o6ippz9AeFHuTC7vtLcDqUpJdoJGzZzvY8YLslHQfitfkS5lIda3bL1+W0JRs6psnfF2PkfxtUA9T+c/LlyWt5/I1jSYw/gtdLxUlJK3yqi+GbmT6xGf+m/qIR5J3ocELDoAbPqFGNK/mEN8FccBpJWWFnyD3jaoIf6BbrzF7hffmkFbNHalSgBgxWxSeGBZoIJiIY+ilQfOJawVYxKGNrohoXyoYKkvVt2pzhlJ0jJufxznhfcdtW8yy6i+szWuW/Pj9wbnBoIZn9AeJMdyybdjSLzObp8DYAO3NvjQAkOHfRZDCZue3Ss91pUMLfiFIalTsKhwFZIQBTqVRLKxKO1DJm5Eu7kTWU793gE4Z0ObewOV34WYMWhD18fXX+S3q/fb74PJJMFYrq7OIz5Yg5yau3enoBXdtf5IErw5QnIHEl7TdgnhkmNyyHWwcJZlAPVff8u2PgBF9IWz9eeJLg7k5qCt28SVgL79e3Q5z0mndxsCoZccnMEb0a+LGY18z/z8gs0kh+PmjDpgxkQC20kj2I4tW9CU5XMVlsXCWBVGMibUJ8SDgD0FYVK+Vr1XFT1XHBgtTVsF7iREZJgFp42/TGYHBlBWsGfHjdVVJWgfLtXv/gZAwsFt6u5jGBqM3N+nq95KoQxCsojKsFiaCZIk0a9aA2P7xNZJKJngRx8AFa+CZVJvfCa0cr3jbw/fT8XESOg2ooDdIGRIbEIxnAzeShBy6oM9emjSdevtRfQKY29D7J6bJ0824Wq8CfKS6k5vQZUoNFOE3/liCQhS3PbdU6QTJOEequbZOIjW+n2U35GGp+6eNz1Hl5cyqgxVreiuFVk6rCkNDa9bnpfUV9m30SiWt1w6fTLHRg1Pk7FYi7dFDCVvzrITrd4d1PCe23jb/4Tlg+FJz/kWd9LJdBxouhK8JBRT39fZZzLV6XdWdmun3uQhh+WXX37L4RFZ5M9z6r7XifoLTZiLbLF+z6Hqgf+rX5Bo0Jg3jGRqYUmdOm9Bcknk65iBQGab66Tc74hBMw/iM510Fu3WEtMR4bTGvmx5HlBGzKooLMvKzH48b6mlyGKDMBKSMXfcBhmpeww7oOHjPjEhUcnmbO73kNkVu4xz4lONkzTXeTW2UKROwdf0nXTi5/S8j3vKYl8sV5wIpIfyVZyF4WzmFJu4+tLXTvXcKWEpyTr9JBL9uScsI5IGpMdfyaT/3VxPjIIy/8lqJ8yClAogqxFo5i5RunAmuDr1Z9x9jgCokA=",
+      "salt": "3915UbOA05zN5qftF4aeEQ==",
+      "iv": "gpdPZZY8RuX7u6vB",
+      "originalName": "ai cie 2.pdf",
+      "mimeType": "application/pdf",
+      "recipientId": null
+    },
+    "uploadedAt": "2026-12-03T16:38:23.605Z"
+  },
+  {
+    "id": "3adbe871-3ab6-4cca-9c92-41e07b08650d",
+    "ownerId": "sender01",
+    "name": "content-6ae573964463b5-79497837 (1).docx",
+    "storedName": "efdf7bfd-8739-4a76-bca7-0e4df887b6dc.bin",
+    "size": 636641,
+    "encryptedSize": 636657,
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "integrityAlgorithm": "SHA-256",
+      "sha256": "39642d9134a13e5e5e0db44fea4611070445b46544239c559c252cf255202434",
+      "kemCiphertext": "UHCDIhLw5sWTU8EoaxH4O0QyYHmilzpfMfqpxI2dHFcWo9XIdUYENWlaGHEXT9Zby/njctFo7uGpsJ8TfhRwRmwXwFg/E+afLULwtbFGH+lqh14e+g1lhWeKbaVTtNa2Ceyl0dBRzIQYxS9lsagk6RGMd8UmtoAlxE7AHGDwA61xJbR538aOEj3dkfYZ9FwisJYFJipBXMJclWhPRtAoauH5Fj3z/xcb11ycwr6yyQvO5pEBCrUUdySZLxiLXvlPtSFvcCjA1Vd5bJTezF8ZoaOKazqg8FT3ZMgHy/lWXCVuS5PGNE+5Qaf0tq5ePvZxaS/G/5XS6UBcgr4NOYgMHrMpIgBUFArZkekj9tIj9rUxsMamcyeK7v7yRgo3j6z9nQPxQ2sHbU0bOFaJh50hHpoZfltWnVFztSePn5ljfuMZBxRoj8ZA2S2Pja8buUX0vfTTOOQlV1ubqm43elyb2vB5nTWUX+GB7TQBfE5EGx/kYb24sDpPJP11HhNjvVrPN9AWMBqJhxH4adz5VY9GQUSQll0UzpWWCg2fUy9uA32ejM1aTX2dWBydhJqTHgWmpDX2Jv22JY/1iEKYFeKszRo3M3l29hStG6YkI7mpVhqcbo4gJkrBnPlkBJ70UplnpVsUSo5DH8BTC7bgx8G8jcogRFM9EqioxN37UtMncKl/lWivUJHOzUPjhC/wI4hrkQeeuFaJoQKX6qEAy3pqtfQ0K1AE3A4Ultb3utVDVVxMO+DBZ9CL7uW05r7KmDF/y+WDmqUXKhi5/IYOdUQ+TC04eRN3kaxh7ObzW0s9vgtQSJm5f8puWiwxKAwJcB6JGCrQHFjbCOZdDAoyALNttqChyAmwUaIvOfIU20p/+KXEMX6zgkaahnz2U7SXnj94btO16KWvjwV3vEgzjPINE/fcY6HnL5DodjspH56GOqf9id8Uam5RfnCR9/57vXCDd4EQcUZshmg3iqVWVBKWgsfqU3NwVO3kcKwqs6xfe4WZCDhnMnIoRxow4NKr2QE2cabFP7C5gbxd3gsgFhINcgNJxB2fCzUSSL2+LjZKNUf5oOAfxwZ9qpNw2zqw0FY4RJbdyRD5lgR+LP9qiK8N+6G8+nzb5gkmBZIbuQtICdLR1lUS5ZY8navXYa6ueEAlfuYXQy+8n70yazZEIKzHWZ5rE3ytp1nDLg7b7WxPEfRyhEueZ739U/24gChBTjcAMfG4QqsBIhYurJoz63j7J/Qn68agNBYm//gp4BXO/vLEGZKXM68oG283i0wXlp3mlZr3Iytp8BoUT4m7zhDQCCLjAnyrrWH7TwWUBqqO+VdUDJpl8/dzaWhuspm0BU8NtN6iDDlLlBgbru76XPPeL9X85GEIYLQ+V+5Y3LVlKHXjeH61B1fnaHuHQHbvIT7O6j0iygywvdV0ovX59GZBkUQ14jc4jZW2SErwId52T5Y=",
+      "salt": "T2MX9ZPVCaxZ5X4nB3vGBQ==",
+      "iv": "j9/z8BnaEvO4muRq",
+      "originalName": "content-6ae573964463b5-79497837 (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "recipientId": "recipient02"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-12-03T16:21:00.614Z"
+  },
+  {
+    "id": "9f8d69ea-4447-4367-9b5d-7c7eae337a70",
+    "ownerId": "sender01",
+    "name": "content-6ae573964463b5-79497837 (1).docx",
+    "storedName": "73304d1c-3939-422e-970b-5d8e11a62915.bin",
+    "size": 636641,
+    "encryptedSize": 636657,
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "integrityAlgorithm": "SHA-256",
+      "sha256": "39642d9134a13e5e5e0db44fea4611070445b46544239c559c252cf255202434",
+      "kemCiphertext": "7rdl6aAuxUUuXj8yDYUl2A7ocX5z7UZQRLST7XOLCyY3sucDNi8yVPkMzvYcbH9Mt+05L+sxhEMe++vTqIuzRElzz3v6cV9D5WYLwQgcia+zg3a9vDecZC6L2hd7BsTWCt5B82J8W8SO49TpZ3nL8qh1R8dQkq2/79pQL5GSOTxZL/8JKXissUX6YyvIqKhDA/VF2VR1WPkTlBJA1+m4hQKE0xctH3xWrQLpYS2tkAK1BLyhMoRWW2w2ZLuLO4RrpAjFw97OW6S3w5S4eQQJ7fNKbhPM58azSDVWVRVMDeW8ArtdUHAP6QX9cgibHhahwGIvTVNoqjXaSdm41zk2VUa2bu1mzyoDHxEpVc+AmudlcLDPKFaoZ+rAgLpJgdowMqy33+twZzjTBU+oFpxVXNeg4JGLT3uNGtX1+aU1uRG/ocESQQDfFWZWGkCoNmINoddkx6y2w9eq1HHhK7cjoj6e8C8VIyb9RgmeKd6n2iwGZ8rE1FNiQxdlA16kZOYzPaycaell/0J9qm/7ov48pq+xlwv6AlgFpctm6GVQIe38Z4fhKCEjONprYRHvMN4cf6TdtSKOLOzKVKYcJ3fjQxRdaK4seM5JJGsPaysbPF8rGR5yRARhkcdRAwL4KXf5HRp5rca/G5C0MCko56u7ZmkflOTl7Z2bOb7hcpjBfwfuD3CpMH2ineOhQI+XZvtDk2gnfC3UtBFqFLLDUT6+iH0nLohC2pqVoqi4MHALqZx13ftlDsAZrRjUZvKXtYE7i6S6NCpj/Y9dwy2xmxJw8K0TNDRg+SDlo7aVN3v7+L5lhqwhwhXxgirzCAWJyk5Zikg0OK6t0V9WI6FPJiKrxwEPNtd7ye1btMeK9ozo26KNFTnNuLnazGhQVsrsnyWx8giSDlxfdFCJg66ZNDeBHzxrJv8mpB6Jtn54YpOPiwYE5YSaQ4Ana8I+ztX8U3GO7Wz84bjY5+89wmCkW0y5kAzkAF8RaHF9qYhlWcMxaibXiPg/zNOTg5dXGatVEI4lkzWbnKt6qH50R3zc54A7UGGeYPvbKBTaaThjwOyAZX1gOGSuUEI4r4LXjXHfCfa3fgjuJEUXekAZgH7h2vtIcmMH9TbJng1yBSQt5dFe8QhFVpqQU6ARIpIymRHoB9Hl7L0CLmm03B8TVx1RaWI1jD8PKygX4v1uB5+KBB8kp/ZX2banZt0d2r+s5s7WAlERfMK0u+q7AkXxpiElLephC3fCTuge09JF8GcBmGiwhWVfgpwZUBVh/oFKW7ZgiKHIv6u9erRkuRyOo3zbggXdGgEOTXvVXI9+GCUfQ/sMM1C00dTqQk5iDhjbUFGCxRt21B7N9JQVt2ovOrLCPKKJAzac0DBJ53s+dnG2soyEgcd2FeXkdk30w/dW8EOsc/O+wTgX57wLxl4VdvbcIma6LynHecLKn1AGtWH2TpqyAJA=",
+      "salt": "xVMasQLPZ8cyd+Xd6y4Prw==",
+      "iv": "XBPzAKYMhQB3Ysh6",
+      "originalName": "content-6ae573964463b5-79497837 (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "recipientId": "recipient01"
+    },
+    "shared": true,
+    "recipientId": "recipient01",
+    "uploadedAt": "2026-12-03T16:20:34.272Z"
+  },
+  {
+    "id": "70632828-b029-47ff-b502-33e5e6351abd",
+    "ownerId": "sender01",
+    "name": "content-6ae573964463b5-79497837 (1).docx",
+    "storedName": "a25657ed-2ca7-4f72-82d2-4c98e16247e2.bin",
+    "size": 636641,
+    "encryptedSize": 636657,
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "integrityAlgorithm": "SHA-256",
+      "sha256": "39642d9134a13e5e5e0db44fea4611070445b46544239c559c252cf255202434",
+      "kemCiphertext": "7/0adwbqFHo+709nf9Pm9EEmBYjsfuKMFCMr3BaVXc6vU1JG5fpxbaCotWKzpVwGvBHuSEX4HbSq0tIqxZP4FOVuxvzRqT2T7769WkJSGMCxnjTqk3HDTbnkPX5kEZxjm2eYIEVWEGsOSNSF5Mt+/8EPmxnlK+iP4KV5b8YpgqwBHo+Yq/81RTvFZ2qrawEJ92dRk//m3QYl2nv6a00efFrkg+XcdwLoFvTVug5sXDsd15YHvkN6LHTeQ3ahUQuHJPzG5iWY85bTlSyLEC8bI0E8lJO0fk9PHCyVhUCl8AGXRhDOIFqORt2Cl5JOodEes84X0damVlKq4OQakqTec4+Mh+oqZaiqCl/Ub4IU8hdBfyza/pwdItGJ0sijy46MZ9tvQWgXXINBj4rwmQeM1xcDQCzLHDSHCLOaYOaHXMVyQTr5DbB4kCxIT/2ptZZbqh+2o9JGYyuFI3E4lP2yHnDhIJVk59S+tfVTN9QGp51QJNG/bIueVQRfFNl5tf/5InpAWQ6WP7VZqHBy/n6bpXvzQLeZRdpo0oAfw+Pk0gePjclj3OwWx4iVmArmSCOoPlgxDLK2IFmMmlvpzznqSR04BWVs4XYxVRWmruW5UNI4YWglnGIeQ6dQ5gI/VYIQTfFZO9S3WhNp/qA10VFwTwdCXiSarkMkc4NQDR5VwTNSUsrEcokljuiVdHMr21OFD+zwJ/CQPz4oEVSIkgq4ZUUeUrRSEJ0bkdEj/mT9kxbmX6ZuHydtfFQ9SZuRaBqmww7q2+p7TUMkQ5eFhv57pToTRNTwTTiLjKxrFghPMmT/d3YILGCcdz/8Gr+forisVVnduoc4jQxH4VPvHRsbk+urJSTsDGBUQl/pqiTAvXs0EUTEIf4y4DnQq/UD7czhQ5GTPcUkdqO0MCzf0yuHlM3ElcSJepMbfYaLqgWCJsemUHhdbzQrN3fS05UdLPnJ5hbl4Klevaqx5/C/TCnczvpDKoWwquJ0PGmahHoX005hFSEjvmFNr4MawWJ/KClB3fVQ6mA7ozRvBfvA3greVB4hRQSof5dY0eT3PCP6soUnYNFOUcvBCOYcZldzMsovjRkKxGPgzPPZHfJR39NivNyT7ZX1r6XX4KtgbijWTAI8djSVU5cVELDNtEIsdVCN8t0TITg8U9lmRILNZk+YW7kVfauIbG0e3avaETvX3jflbyqUPHDiTZGrnSdZMGki6vc5P/Wk0WHepR8dyPsWf/K98oPNZjSK4QmF58kEY8OLVWs2yKEDGG1XHp14nngMcj4mNDDJihd6hRrPU4l6o3+kFsm3Yi/ijjktAk+2HAkDhuaoH+f26ptvrZEJL+5JodW9CYoioh3E2G8BnAdw4SbLZZGaOfqAZGK2MF7VtvhkqMpHe/BCJjxUJbCzA7Z8c2RAxVocK0IdM77PcadWUlB0S1tGU3L46VGLY9cFCsU=",
+      "salt": "UtWswg4pp8nvL9M3mjwb4w==",
+      "iv": "HxtjUT6E1pRmJFg3",
+      "originalName": "content-6ae573964463b5-79497837 (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "recipientId": "recipient02"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-12-03T16:18:38.093Z"
+  },
+  {
+    "id": "ff2c1166-630a-47c8-8f74-562d0d735deb",
+    "ownerId": "sender01",
+    "name": "Babureddy A - Updated Resume 2025 (1).docx",
+    "storedName": "fa1dfc2e-76d7-44fd-9b01-15fd9afffdfd.bin",
+    "size": 33816,
+    "encryptedSize": 33832,
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "integrityAlgorithm": "SHA-256",
+      "sha256": "cdb2ac5be6931342182db071e86b052167551db759b3b0ca7e2f76dd84b2ac73",
+      "kemCiphertext": "SLlz44qLpkOtR4tkqPNSywgcPHLLkuXWg5+NLrsVLhnY2pOCaGUcGKtKxuL0KXVxAkLSLRNg9YoeSGXcc01th4dM3b7yz2my6u/3VEDudXkLbQG7Shzk++kT6nOdLh8CCu+hgtIzJLmPZDVCZzjgieFAGfjwu0SqU1sZdancNu1KJG2MI62q58xJYlHCT+yYwD+KgXknnNjO45WHF7cE6OypIHuG5cZxrwuWqIfO8AYWiKFfledoac8GidCmoXTppLm7MYoWJV2qQ9chhOD14sicef1/bmyYH3shi/j5KH8xZAcGoAlIqHGqGpX6z52bpgaWdHzbaVNE+km+VC0RbMOQimIQjlPoZznqCHKbqk1xmgaRc8rG2NFwOuOu49ys+ca8h0Qj9mgaiLIsNj5i/AyE7T/IF0S5U7YfatovaD3vMicQKd5DqO72PJK3nsVY7ooJDUoVMsseTgw4ymzkDU1ymroXJV0HRgZDcagTepDtvhY7u4vaJs2G5vWs0aiMeh9tJHyyXiagUghHZ7aGcHTQ+DGnq1roAftczMACEVBA1m42P3PqPPYEak+CHD2vGYR7zMXF7825CvxPggb1eB+Nr1GSVoVXJ2Rbdx5YLPJM9cGY5i86FqWbaEq8BajezrDuq/Br5ZOUNquI3fiy372z+WQauzJ4ol19+A2xhgE/0lREwQeDCJWfxQgg+7BlRon6oQR4odMa4sNcniOOp7yORmE6qOogg2KXdJ1viYMYpZJ768e3q6a/uoB1L4mfw733WSKgZjpZyWNBmWHOirh2ItadOSqGr4pVufOIdIMm3BrVdlz4NhK6hxmpWrwJAgjWFjhf30aNMgE+2T8eavDOTkjbNIIOmKYVjZ1CtNE1NtDI5v7ghteEMs/j0lgVM/lBqM14pEeGyKhdPS1aIHon3I2A08cXZ+mpPlib5zGUEABbQZyJK7LX4EnzFbriffuXEUaJ0mc+G0Lu3FS/lVZTFh+9bp+EVcsP2CGE1CzrR1oQ2nlK/c3UJDfQe0Ny8msFS0KbVUwcC5prujX5pAOhl+LNSfM3Qu1QVhKcy8AiDDFpWsCYcmoJo4izSHUxJwEiqOZYyvPIa6pVZUe0/yGJLFbqzxi8nnHxnoJhtWvpsoA+S9e0V+iUpYGwc3z1yeys4W0lKdqod3HKb0peX2xj9HoItlUhmZyuF8LFXWh+GEtgdHDdLMMaPbkMqKvYg1KLCMaD36kbF2CJoEVbBAGDHY4XVbNMmR/cAsHuuj8JWrjQjcxQ/5UOkQZKvXt1LM0tC71EwkMDwmLe7lzV8lpZmhaFla/jZuYlP0Yi4a/YEWNmYZFRM2ozPvcDQJNwjP8vRTGz26oiZxFElQeLqBdhBqKzR6QHZiuBk7X/hugYvMQ2A5FDIVYA4F73VHq2qw2ZGExEzJfHcrNYXISOBSLCjRm3WVsX86xLGg0l4NY=",
+      "salt": "bX8YD1vxlk37IjWkvMLSRA==",
+      "iv": "lwHXjqthgQrq9gJG",
+      "originalName": "Babureddy A - Updated Resume 2025 (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "recipientId": "recipient02"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-12-03T16:18:15.363Z"
+  },
+  {
+    "id": "cc16b77d-bbfb-4fd2-98ce-119462f4005d",
+    "ownerId": "sender01",
+    "name": "Babureddy A - Updated Resume 2025 (1).docx",
+    "storedName": "f59921ec-88ca-4122-8d11-0ac99007d45f.bin",
+    "size": 33816,
+    "encryptedSize": 33832,
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "integrityAlgorithm": "SHA-256",
+      "sha256": "cdb2ac5be6931342182db071e86b052167551db759b3b0ca7e2f76dd84b2ac73",
+      "kemCiphertext": "eCdc6oicFPq82lpiEbBMpblL2MLj8Js2hvEcSq5VqVA7rIGAvRzxVtM0IgSt1hQAZsnrMNKzcodPg/zLdahqFkogebttjYDtxVZlp0q66+WQNJx5fPppH+sIB7WXUT1+5IZavDtH4gypGlFJwiSgJEgGtJ42B7Kh6fXEzqFZmUNAXCXf1oXrkHJZWW23MTTr25HOwpJtbEkVaT9daQijf+LH2gOfyVKC7VVOkXb8UYEdlx0ty/RrgF6Yn2/2pioqN0sOaUxKl4aIq1UZiZUM78V6ApfyQ1wB6eYzklLks8gx6O57c87BLvAXiMUevKGvkOm+mRaPYOJzt/NHOvawAPB1jfPbSG16JEpIcjD051zdSSQqyJdAYfID32jsZSP6IArIXi2evHHus5n5GGAkRYMgxVQx8fiI3MpUfckQ1nPEwM6MaqNa8q+jvqvpB/BEis9JucPk8QM2LlFWFFPbL50DS+vXRJKFRu7FDJ2crsby3zHViGNGqvJ9u5fYG3ihoH7R02Em0rObX8W835JcEv6Fj3ZMjhePUzk2oNR0sMGiLLjvxncQ6nQ8PvXvX5pKvvxiRZdPsxE+mnE6vsfdDY3sEdtW3aeX9nTmjxP8IVYS/zdshPEAjrgnl7VuwfE28JlafLAttQI6CFC0uukh3sksQc7P832YLRgK4eQfWuNPdOmQA2Ltho9KgGuqN13+JMAUxJwYBxjGnBzmVIb8+i1X5TTxKHpHxEqpYo6kaMhAV5JNSe0IfoMUwOztNzPOCkdqIhMJk5AxI9cUrDdcNShRLaCWlzv8tB6NcrUXclUckicyTFfSLh4sffDh18acJrPdLGg9XvKn9w3cdnogPzOoT730I/YvkWBH73+QP7IJXt9j8siaMM1zL2qg/pYP/fd1sFRvMI3dImXAqAug8PzGf5ljaLnedAFI0P8lIsYgZ/TUMU69/hqALhwqPLd27Z6sSlKVbk8uR+WjdR2t73dY07ZpPy5NjD5kPoSXgwafZPaxQeLph/1lQh52JkQyYkbffKWA0U8no4TBAtxs2fcoHqINvW07TM2+PVBGXoVG6edr2ORuS4Gd8GFTWlzN2HsJkJeAub3WHVWjGCE/v/0qwkQGD8FzIHsN2z5kNYkXZxQht3PSOytB9gi+y7AziY0Mk7P0fEjqWULWGBtnLKgTdeZb4gc+0ek3DsmORK3Rbp8DHA3wwxCpHb3STy0impGeUoi+4RnzMBP86XLG6SteavIF0VC0O4ASx9qz+6ny3VRvMAF9Y/KocvkmbRS0nZElOXdSPZn98vDOkp9Gjw5tOaObnz7/4c9Ene862OVDVEFygx2fQavmWc6TZSXlgf36HB3+ET5I11o8Oa/fhOhOKi49MpUM665OYbt2KK49B3OGXeYHXWi6dwbmhA5pO7zg+Y7yOd5HMuCEgZ5D7Z31X9qm5CPaxwLiELciLVs=",
+      "salt": "9OCmr1ZJBWUnN17CXJuB0A==",
+      "iv": "5qgpMdl7rYHMcInF",
+      "originalName": "Babureddy A - Updated Resume 2025 (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "recipientId": "recipient02"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-12-03T16:15:59.453Z"
+  },
+  {
+    "id": "987b9b29-6942-459b-82cf-8080991444e5",
+    "ownerId": "sender01",
+    "name": "content-6ae573964463b5-79497837 (1).docx",
+    "storedName": "3e4ee3b5-5ca7-4799-ba6b-16c6bdaf7af9.bin",
+    "size": 636641,
+    "encryptedSize": 636657,
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "integrityAlgorithm": "SHA-256",
+      "sha256": "39642d9134a13e5e5e0db44fea4611070445b46544239c559c252cf255202434",
+      "kemCiphertext": "Y+QHHNLyYxqDeu+zYaRMwkL3sM7NZLU1RECSMxKsqkir1dQY1F0Qog8NRJV+WTOuDn7xeVQTWmOMl7DDPyfxcoOjbNYui2MYijBasc46q9uhcGKkIH4mkj3wX5FyL+RXm+TJyGiiukPMfLo1yvkgZ16Gv98C7IeYoDVPquQQN5N9Ww5cJLsforDX0Ota32VGgXFwVyb2jwKu4+H7clJvUFUBp29akrSoOOAqO3/qaiLGb8DG2XYIysMXLkZ4vAu8OpO+woPqVF0hWAKcKW/8gfPWyrB/AxsXXwB3xYws80CqiJkYJB5MmtatvhnWntmkBgIX8DEYHs1HjeGV66miTkIkGodJ9FcEEJTAlz9+WEZZoCwnSwGZ/5FkHxY8at3Y1Z6GGazoKbiC9mcAvxnwwhtYwIeaM1cK8A/cICDRYUSACi2DcVAcniMVgovTJtHIyKRoUHjDRvK5g5mSf/dOvCKH1lrWHcJ4337fB7GOxsoFx4wRRAglDHdpwJUDOtdfGEzXgvsGdPq1b1UDJEdG6boUm0nI99L0b9fn5d8JJpJwnl8WEzWXdPxOmJUGjWMjAYa6snIXB1JDVFFAtQBg2aytS+FSMdfP22RNUqxqxmfdusgp2g+n+CnSjPIshzsqEmsheaNzwwOS7AVPX362+LcUDIwqIcO3nlysBQ3cP/GVi1YxgCalVoxRgRGyPmirQL86vFICEqHvWvZnHj3aIVldQgY1s9/2tb45vSV1ZuzS3Ljes9rQKrK0IgO+dLKXUfeNiIhRBs+I2Nj7UeRLQRBVSWKnn6h1GMphJMg7Ye5H3yS5cdjVHSB7EaArVRxUGQoG8ClMPIhhRD6JIu1z8kF/Aifazv2Dfca1lYZSoQ/BcQOGazwv1crwQV0+UI5tLkU6yL04yXZmKFJfPP0yT/zDw8zvYK1EW0+Wq6Bhvav2dvf/97ctHLIKaTBe6f1yOU+oqZRrv6cpM5Jv31Z3qNvPvRyAF6FPJoF2Qd30/BXmPnUnKYgBHAYc2rqQ114cdUZ7I+wqgJonyzxp7I4QZ+E0ZxYBd7viZKMxRBRjpSqU9+TAPdNSKkghr0z+aE521+Y2Bg4xTOvzXJX1f2dSZ4hGuIy3GDDtj8i86D0D7kCdkFQFM9G5bY4DxE4fuB/v5AxaRalfWZvLtaDasDtoM6MjAjDfJ2s3LRjWnENhCnGVtt2l4D1Yu4J8PDtuzDjYvPcvt5N15CgLs+5CR2OTiuj+AVqiTJbdiOnbe96+NP6B5F5HOXzr9AXMYqYrfmZbAB7y2pWDB09x7F4fN4CPgb0G0IUJV80utvIaYt2gvvdnQJtrrlyDJS1wJrWXOMfK6tv5Kd3ZLPRCfI6PPwXiM3H+L4u+bQBe6iSxEhxJ0QbWYxPYMHMVGicVjl8xPSxUZj2JGA1Mekrtqp19AjNYRT7+hjvyTfvMtde19E50c/c=",
+      "salt": "7oMCWIXdMGGFVsCwMTPKjQ==",
+      "iv": "rnZxuy0eMHICFG4k",
+      "originalName": "content-6ae573964463b5-79497837 (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "recipientId": null
+    },
+    "uploadedAt": "2026-12-03T16:06:01.455Z"
+  },
+  {
+    "id": "63fdeb08-d21d-4aa4-a9b1-240920727524",
+    "ownerId": "sender01",
+    "name": "ai cie 2.pdf",
+    "storedName": "0a4f458b-be12-48d0-b8b5-a62cf1d46ffe.bin",
+    "size": 295355,
+    "encryptedSize": 295371,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "integrityAlgorithm": "SHA-256",
+      "sha256": "4c0d3bf3232fc97ea02c6e083d81d492b89b73e0dec9c80925d5bf81ccf21ab5",
+      "kemCiphertext": "xIxsNBz7HBHzWYHh4E/FjcYJ7bf/9pZoPk40mlrBdbn8dzpnhVmP1LUCNYZ7pLr2Ha4NpHATAoC+KoIxoq1CicilfBT5oGjYcQh1lfIZejYPR73Eqz3RKfnPCnwspzdd8iS9LynkMWYC/LtDXpUsyj+I7N96NJzp67jCtt/jjNxZ5SybwEBP2tOWcCvv0YLazTx6Oe2hKik/lO+s1beyide9E80LDjfFl8p1qFTPa9bgzTKNkG0Az4/9y3QW38+/T4fHKqerQ1f8apGbo6QRw01Me8xfhzIZp7eiFkHO9e0EoDJTlvR0tF9pG+/8mvNLQ4Byc2KGj8869ID8suhEIE3vQMpa+JwWkZei4W1ijI22b3RGpGc+TwJv4Djt1NZLYtJyI+j8JR2Ip/rWGyjalbaXwA7J1uQxGOmPDXeerLT5RoC55xzYGCm+6XpLDSK2CgAJK3OeV5DrqV0UXRkkA+jyaI23sw8oplz1AKtIVEtZ6HYNdnazKt4/+pFY350RavokRcpsKb0gdVsaxInbUXlyP6g0AHubPy9U34fnUWnvUgA1N1aw/37+lXQZNVZCgzCfmjBfzS1K6usRKfX4h0wFRKJvTW9sJ0JM8bgNqMz8ip4v5xfezfToTc8s83bY+FApubwgroARtOAn2a7i4p7I8bzdhojlAPRf6eXE7jBMil5H2yTfnGZdZIS7ULkZOF9LOX6uQ8upsqCGn1Q18uLAKI1j7E01J66kmbxQOexSniQfbqg9rtHoBmxbLgaLRBS4j9kU6d1Kz72uHocS+DL44B0tc+gBEsdw6OBn/7J0b10zIvz1xv32mDMTs49Ra88cHwa7UJR1ZfSnD1OcjvpqRdYGHhZBRXnQCU6hDtOgdThcPS17xA8ktiC13P0aIOa3q98spT+l7IzMod6lXlv3lbBvvQR6EGfFABKPeOcGXxharwSen+98YTFMSe8jLwNWD6NfNnusuwU3GZYBLYhGJiQ8ieXjF2ADV1rrKvhlfRNQtBrokCXa2vcklpGsqG+Y3zXS06GUUua1idAsJN3lWG62oPi9DF8Di+nt+eTkMcQSos2pt7Z9/K58Oh9QBA4I6JkGE/KJWkabAYx0B2hcL9uOimzWxrfbMfZye6n0IDY1ikbJFlaX9w2pXilSPCe+CHvGWhmvDXsd6LXptNSl9Re6sjsPtP7Q9sRLbg39k1RKaurPrrz/Ll1IHerWB5wGMjAHinN0CcpOGZb0gXjOTaEC577t3R3OwQh+f1VWIfLeSc2UDdH3k1xYOVtSJo/b9V0DMnXOEK2QpE92SJ+YrdqYipyH4VKfe2uZ8VnyWc3iSJfpBllemDniHvQ37f5/dDKZq3+Gu00VMW2x29tw8T8ab4gA8Ii3bHHof/77kQaRvSPblE60WLUM5C65TaDHoLDMy9gIC8NeGGVE+eWUasnkRaRlPtEmg87aT5I=",
+      "salt": "bAh5kAhvS0n3GZKzJCtJ4A==",
+      "iv": "Nz7zMRX1mJgS8tCl",
+      "originalName": "ai cie 2.pdf",
+      "mimeType": "application/pdf",
+      "recipientId": null
+    },
+    "uploadedAt": "2026-11-29T13:30:19.586Z"
+  },
+  {
+    "id": "c2d4b990-6abb-4d02-8d7c-939812054a52",
+    "ownerId": "sender01",
+    "name": "Babureddy A - Updated Resume 2025 (1).docx",
+    "storedName": "f16af029-40e5-4ecc-ae71-58eebe2d2818.bin",
+    "size": 33816,
+    "encryptedSize": 33832,
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "xCxGfeqMTiWv3QAigWvbPQPdRbec8f7y2EYSvbtP0QM1AXrMhwPtxrHKvVJdZuqkMOpiiC6bYldDv7vXGQ2Jk53F3Thll9XBf4+d4PgA99MW7X2YFpLtVuSHMN0UCR5GPt+i4pfiWAcLx7hrwv8b51ye6PFXqSqPbY+Jpb78Np9+FDvJyODkkIVpsjZAGieH+pVdqTACehDTM8ZFAPZsXMJZWUFJLPV+BYraM4Mamzpq6PJelW3W0tIIug9PxmPE5NVECr9HE5H3GA1WQGxHgZMH70Z1/TBJ5p77RTp8PZfGV71MIXC9QmrR9f9F49v8lQD9a5CeSsVp0Rc9vaHat1G4iUoEA+AGR+FdDR8X2dCjQKfrdOar7Ag4noz43SWw2NNb9tgan9RNrvlsAcEpRajDqM9ahtaw1Hw6x06H1pgBtBxdtz+002GfZCtB1YaSdWbBfYkc31TjsfDLzuWcbQ6S/RjG1JiiMqqsDmTW03yb3UlJVKXw1QQVu30zPqE+fztrjabrXjKo7Wt3IYqfnAYYLWVmecUiKglP8sibqhM/ujf3fgzzTodlvIBSodj6e9nJEkFn518MhIF7Kddu/4wxLm5eXe52QhHNvWnj10zWBYMcNVX9llWN7P79nCDxv69bwf1RE61qHyKo+Qe2UlmZsozz9FBi6YLWJOeAWZG+/7uGVoHofffBtfIJ3n0tuX/cRUPIeaGyG1zdVKarKLUL/AZoQGLIHx9h7KSupomTu9kVgCOhD1zactDftUm5kMYpheVjQ/GiBQ3Q1gxSJY3/KRBPrzqfydVjZlM4Q7cL0w9shl7jIAoUs2myRxOlfuoigoKRY9QpSfB9mPLA68qEx9R3+yL52R+sVMKwP4HUuu18VyfxgiYo3jhkbXzWa9SDWET1c6NBqLh2HEpjZOg43CyfU3f6s1WtyQ24uzkoBtngcAFwEjDKhVliY9QBmu1TLn45aUKV4G8MaGR/XvfHiI3LfA1Fzw4Q2UlU5Al+YB88omVjTHemONrrWUJrwe2iS1P9w9MTJYGN5JSll6b0tFsps/9aMC8EX6iBDYqa9THZF0QaOvjdnQPDim5G6yxF2pNLxG74kEd6dE2rk4gcqi7NPkt++gTE96/PLNR/fq/m+H4HkniidpCFGLGc5jr0H9W6Hf1+beDky/BiJ8zIDf6OV5EQHTCPT8PD5BngHtXy1RABEnmW2MzXgQmnRNApmwZMZfz1Gqecc1j8Q6OoGeacc8pt6g1zl2pQ7R6whYFdbFT5fFtt/aCX3U8qlrYTs/NqfO9JU96yBskJwm/VWYoA+UbVh+I2FzGJx9xI8Z3r14YSiR0C1//OTMbLuFuymzoLC3C6cECTSAKe0mp7gApvjXYatp+ZnHVeHHVNk+Svvt+EDbEn1BxFxAx5WGa8UQOQJ7f54H1dl/KeTMK9mcgOMCjipJJOFE1bRJ0=",
+      "salt": "izmWKdSEELiov6XT/DBV/A==",
+      "iv": "OO3E6hvGsDGXSibW",
+      "originalName": "Babureddy A - Updated Resume 2025 (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "recipientId": "recipient02"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-11-02T15:07:58.613Z"
+  },
+  {
+    "id": "be196d65-1e52-4778-be28-ce06a28ad32b",
+    "ownerId": "sender01",
+    "name": "Babureddy A - Updated Resume 2025 (1).docx",
+    "storedName": "28f94724-8b7b-4355-a323-ef0993c0e1cd.bin",
+    "size": 33816,
+    "encryptedSize": 33832,
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "Y3FZ1fgUdv7v3VJ7s8mCC9pmBRYjDFO5cxedaZrV3Q0bc0N9BJRAW+iNBItxEXAmbtkoi/tOOYnbg+ZHoLh9hsuTucgFXScFTmubUU4Vw3KbVWo6omL2EdXtEh2ZgV2+e6Dk+Kjd7B3AuG+Uc2Yj45B2XZBgu9KkBqdOBdpe1PDitF4wWSboqf3pgO6yLlQhZTRmhVEQLWhk/l5if3z5VFGZwB9256ELnDw0EyOlEiQvHDgcG94sXS7Qm02cgnS2noHrF4qGD4tWTwCrpfLiwHg6+CM6clPzh6+y5MD86PfVIlC8yMcwaG0QYgUy15dMAqFjQYjusScIrhXFk9bQZx3x+KviDXv83KsnIEABtpvzepVqxotyUONwyWbeK9I9y5n2GX2V/FGA5p6eKGhK/y3C+QJN9XbF2DKf5e0RlSZGexCgX2KhWalcgAHl/TiQOlYOpEKRS2YF/LwHI6VZu1Vnb1rQ6c3IYSFGkV/pou8CUG6j1MwBCWWdC2iwE7EMMFLYqNzASR3EaWnz6f4V+8bqGD1zy+wS3aZmKcilG7RtMxNyAWBlQVcigauiEjlGdmmTQArUD4+VfL3wqLTrfsYTcyMPxTbXcAPif3MlOVPAsJWkqTGjrq8rNxWNn02YI0qNdD/aOdot6dXJ8yk68YbLtooQO/nyx/DWVHN4/UYlQtv3qHrDEo2a/ictmUmLGKLuxlEKQ3h4PvfqvwdyOWZ2TAnSeyPBx0IqPKslaUNKh2K+Q8sWAqF5zY7QBWU39NCXkqM40adrDUdJKEUAIJafXbiTuJ9QzwPh68ytqyCNZp+hUBJjcRV4/5G64P/gz3GKjyydMPZKh2UH/rYGF81qw9xJbya/gs6KmtLCaElcumu7PenjBam5jCTowHpvonkVu/bK5CgUPV/N/nYim3F+WaJC4/EOgI+XRbAMVJosH+RbroYwKFCNNPxsXUTPT/gY2o4WBwi0g0tpyK2oovVs76DoLjMwThWNw4M36WpEhJCssFOI4kuptGAS+NZmeJvDGxFMjnkEEm3cgknQnYFpwfa4oGk9AxWOhjeZDtJP5thzam++tVRlUg/o32eYdYV0RONsnTAN3GlAZYQPMueVdfiLgnOd5pBjcQ1R7IjXdRpLlEcYOWUMRJyHb7ijRexM7ACWcxL+YfVyMAbnpkqhSTpKd5IH47wtiqz4hANAvnKTNRaUUi6DssyRkakXgtMR1b9V0g+HkvsdwqedJlZaZ/6Cvniff/tsN5hrmLogLxB9hkt/kRULSHqVcGglfCEuRcZbHG4JaNqGH4djhTfSSrKM+oicEoyZGTY032k3i2RNSJSOGQunwZoIxG7AjZ/GePN4wB+yjtpw+ksWLuupw0hJcUvGWzjegt9XoOiUE7lQ5Loty6V3sGO9jNDe9AdchKB8uLuDZfSEfZu99hrQoYGojmxGmBj+aHmiJl4=",
+      "salt": "6TS/u9nSlccTyZhDAPa5wA==",
+      "iv": "TwySa5L4LOe8GmH7",
+      "originalName": "Babureddy A - Updated Resume 2025 (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "recipientId": "recipient02"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-11-02T14:56:53.444Z"
+  },
+  {
+    "id": "c4cef370-7d2b-43ab-abb1-917c52562804",
+    "ownerId": "sender01",
+    "name": "Babureddy A - Updated Resume 2025 (1).docx",
+    "storedName": "ca565f02-5b6e-498e-8ca5-3d9eb69778e6.bin",
+    "size": 33816,
+    "encryptedSize": 33832,
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "A2HG8W8IvmKPsHZwlYHpZDI5CrOpn5a/3Rmb8t4UUBMyDPpVOTvuj2RZxUzb6zAcEWVSwnBrtbVeGcLAeKE07sl4P0iMNgA1ydpcHzXyw1AFz4Wgyw0RlFREnJE5rAvLfnF4YAZYCixbyWYL2Q/ejrU8be4rpfX30Vt/+pu1MdSZh2EclNBMHh4Dx5kZldcyz8JnFINZsO9dRt41r6IGyIfM+DdrukPo8ZTkiomagE6T/jj2INx2w7Cbfmet3By1O5LxK7/g8r7Eme2IjJms+ogliw6VYjlBePdlI287hrG/kMHh1zueY5k3gulk8DZtsInaE97ZE2lN+A8lO9e32/ZLDQEBJxj/KCcBtLVuxomGrWOLjrMr+gw9jgKTDabnoeKyLPjNkeGcLBRmDICOG3Qj/Mhm7illkrxjZmbFZThX8TvPG3lnQ2YAzY5ZLnGT1oKqMCUXJYjuPGPjJUg+8ghGrPD4IzVW+bB0mXMojtevfDlkk+ffwXS9HMk3P5EHhXqL4jzsBKwgwoox8uSL4M70f3cLgPPgdVNs1avSLoajKNHCvGRsn8Wk9YN8ewny0HZJcb7gghCjv9XJB/XYONRADPfnDAKppPB+QWSWdK3xTA/dSc0qXfHyUiL2L+92Ae759zLnNqrtD1rhwtc/pWS9nPrjtnOqGLpdrsNa/4XbU3W6/wJTWbvHAANEVLbrgwAt+uz/tTDJDV85JnYhQGlnYU2I1gJNuU1CIGF+QLZuxBJ+awTY1RQCjwKlEWXil/S63m2d72VnJ9wNmemVYbtfhfr9nzQsegWALfxv2BlfmJtpOOWvRt6HJcZ5MbcD6iiWktayHVaXK0REjmAaOXEqTHx997ZpwZA74ojb2pdZhPfxMFQ6VJjnJz1/4dl/Q2sgX3H40Z/DbzisvFxXKxIbOP33B25ai8t0Z+aMq51xe894sbDmIleD1CVBPVA85T+m4Oi7SHfe4ePtZ56j9ii22aavd8gPIrNWy4YDBd1mUGssWk/eovOZG3C/awMcN0MdSnvmQn3Vn4Ysz5jf8jbZboEMsRPzJ0365SsW1q8GyCD7m3RSo0/cQ/hlXecRzrrSjtn2yyUvNWbovvVKrjAjZAbxskGHo6WuT0ecdtOVGyC+2JlCGt86KGZJXCIcliPQ7HxisyPJgj+CgSgJipL7/35q9JqpQMICZedDQ+TLO3sgQ04QWVWhsqhdVr5Lgp79i1CytfCSNOSJ3XT3sDSQIV3Gj7/O6sKr8BuK+1Fq9M6RqsZl6+IUkaDC3YOn4jx+ZHEUC2HyU7yVRICBwHuY/Qv8vuJNihzoXabxZ3qWWSOgJF8SnAg2Yf9Jn254rswot3tGlZ+rb1bKXE16m6i4NBlPqzMBDiP8gq2OVz0dcI1Gij54hHCF7TRlnYhDepEtFxEQoz/+o3Kj+3Aiup4ZvWjz4AynqFTSKOQ0eEo=",
+      "salt": "qHmePx9louIaLQuBKkVm7A==",
+      "iv": "XQ+Lov9oo61gNCoz",
+      "originalName": "Babureddy A - Updated Resume 2025 (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "recipientId": "recipient02"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-11-01T16:02:26.767Z"
+  },
+  {
+    "id": "5ff3ba51-a5ab-4d5d-8340-cd9ba7139123",
+    "ownerId": "sender01",
+    "name": "Babureddy A - Updated Resume 2025 (1).docx",
+    "storedName": "7f76a437-869b-4b77-b3ba-cec9d0699e55.bin",
+    "size": 33816,
+    "encryptedSize": 33832,
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "aGL3N2D/N/OFXm0b5lxJejf4uA806EzdkkExcHiXh5bO2BZVki65WVCGTtRecgBmfhYHL3h6ExlUYLBgPR3DhhXZIKeCT3RoH5XUAXajAe5pBsgvZrkzjH9i0h0W6Xk+1g+lf2f1V7kNyhfyLt4Co1zhyTBQ6PHcYdd9IBerJtMVLXp4MACM5gfC38ier24UG3hNe0L2I/EI/9Z/wIFkxkuPytduScUP9VJt/J4FaE/wIGHlxln/0h+QeztS21Cuyod9l7PYBgWsFsCS6pTm2aevQ81m45wZnMzTcEprNLDU3TmdBANnO14btpHUC7jXTPUmYn3rHteT8Gtmv1UzO9aCpSopqtDm9LbGQgBTVwR2VMeqpv+kGlORn3XlGyQv7K7z12Z7kM4fekvZ/AzW2baHfVFXQKH8/TxEHiU8/src0blMIeBSx1qalQsqyWPEzf72YZ5LoQ45LLZ7GkMgLmkPa1/qdrj6DUDO0yTButXKul5YCO6wQWxOaMAU+l65NwOReOCCvzWigkUiUhhY6U2BRCvFh+xz+54eoQeCl1X/vdk6Xgetr/05FiqoiNI2IxZlVaEU0CL4a7WmIX5C5BGtiWQxZSmJVOWM51IkNR7vDolHt1g+sVYvj605LRc8ahBg2SwXJ3cN17KKaPo6BUrISHGyobm/7LiZU6GxNrQPJV2deiKmQYfO6m/AkWIDj/qxwvZYsKaEVD8D8JctTzvTIGy5zLktsrzVKn+Yq6tSmbdhyEKSXJqlWMviQ5M+04SL0yM2lFA666tTweoV8BZHJDRUIgoL4mxe6ReujRkBaxZiJvI+JSYIhgjz0hERivOh1llDMgy7StgpvkkccK8L4bg+vq9MP1aJNZWlxI37gKKN6KgXoe2h6OikyNRdbuWqJY9Pm84w6SHf34kpUnXDeEf9O3+8Xaq/ZQXTMsmCaLtwA1JhvE6rCMZk1ZJx9BHG1UTDhyC0bqoPCEZBXSBdHn258RCX/Q2XghpYmmeV052/aR6NZnl+bbZyIsR39AXqyk9e/Pw5+qgxvegH1MAjBmWU8stCaKt1IvGaKN4GAyc4DdA+HaGn3/2IqLzS9SGInDYaBePzrPwNJqFDWpiCV0+j3D9WXBp8qPHii5DH1zRTD/G3Bpp/xdwCNk7KC7yK1mAC1VBfPxQFn/oZYe2GHEaeD4HvoA7fglnoFXQnRa/7YXotDohe9j2hwXWlrtiRXY697RR6K7JOS9RAdNvQw8zsy9+bohXnlwoxydpUzfMA59qWnBAg0+mJzk4rwsHoPz5UIUmyTCH1W7DsXUGRW3oMOidvrp/2m0Q0iGzKGNZyVGIvaFR7dDTd7pKQIIsVOhNyHxmYKX4xXZLmvT7jPtfc/kDFeAUr0Cz0ci7FmvfezXlYIRR19ZkmEgTB1U2au0X0TfB5aZf2RRWLbL/NAxHr8iW4yUYQbSGt2OE=",
+      "salt": "scjbdRGbf4eUuPMCkDarBw==",
+      "iv": "roIl0xqMdLV/MmZ8",
+      "originalName": "Babureddy A - Updated Resume 2025 (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "recipientId": null
+    },
+    "uploadedAt": "2026-11-01T16:01:29.542Z"
+  },
+  {
+    "id": "946e7352-1d2a-4383-9bc8-f4256ba205d5",
+    "ownerId": "sender01",
+    "name": "MHC_PMS_SE_Case_Study_Final.pdf",
+    "storedName": "15c414d2-3ded-408a-9db1-6016857e5966.bin",
+    "size": 1873403,
+    "encryptedSize": 1873419,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "5mfd1hXhZfoq2TytlCI1uOKB18bLIVjU9G5tZKbUPl5c13noEefSM+jqhpm1AS51QiW6fjcbgGEbN9LMigf9iJij6hSuHcrECL4QpcTS5i7B58c6tHT+WJ2sXozsxn+nbw3OWLUyCxWeJ80rCHVyuttD1ucsP8SEnVq9u7JKBBvrVixAH/GtvLVm7B4K84jS7scS6D6sWHa40UurioX6WPq3dHnK9ySjDc/7lB8GSpcJgYdbHfhU9+6gCzKQO9UjlENSY6UOAr/AeIAka6FM0OAY+1wTQMYNivaeIXfstwcEKykWyAP+BkJ4zeIE9t2LISY3sv214hTM8QuzfUHQtQciKUgwV/0tEeWpUvhBIJN7bAJ9NpGZmQbHwtbHlFuPi7q3z95KxYS3m2CxgcGfTsj/QtlMNsgQalAC6bxw4+qHgouO9555Yp8BO7wI1YzdZuDW1w8aQXaP2MlFX7suoOok3T70PqCdb7Ago+860CupFgVwxitGrZ2lGx31NtUzaAFhPREDqVlLMT6dWpX//itbZgmK2mpMWSgGHl+W6EQ9V+IpU5iHLDWnrxXT/cijUIb04T6QEnJHwOhMVnCRAV31jsdxHnnR+YDkP7YohooF6lq9QrCGUELOUFwXhIgFFrkmObI9+9DQJZC+qlqWmoQLYzWH4MNzUduWLWqPohYChZuWOZFNxBKHT24c/qlO5/PdId2S5lYxGWO/0fdikTZK6CpEQTSHsegFTPJ78mQq9my+XfJeLA/zQEhElpG6S4ieMYkdfHCuKPSVjCeJoR61JZXKnZTwhnAatM+mTW5kDke6TQsKkUDv2HpqWzxshwS5ufDN7P1ST1BVKCGk/PQFTOLRNo6sJxlRVu3PORzQGw5FF86PvTeHi0ARttYL45UV53w9YwKfOf5jJwCNiHr1lTVCIkatJ06V4fcSAfSHe693T8o/lmZq8yB9J/qHZP3rlM2EuE+05SxUS5Wiy+njnCY+roPSazsgF0uB87SHqXBYZGR6ioueL4cDT0D4KI0V5mvIrZA7tfGKOGdtabd08xcBCd47+jADUzkRfpl6UmBrKfjavE3g9eeIL3M2G3wRdVAAOi2Kvhv+VWKfCIbTdC/3NJVOQHWuXQj4FtVK0TJidlg9k9FNp4iyfLZmJ8KVol9j8qJtjdxKaBnIyldfJ7PZw2IO4eghCzEi46TAu0M+zqjRqXaxq3TVxDNZa7GmoZUTgP25AJ1LApFHqW0Wk9Y3lOhySRdgknPJUZ9S7W7de19yfOYDLzXqb0dNHvqD+NYq6enlyWj+88XgbcfaW2MQSRIPeKDUYdORsAj0Xolw0yT9leTWwCByDgKlil52JvYMCJhlW5f7VG+b+47jzPIhgQpB8w+IpP0VN2zL6XmVqYxbv6RESMiGY2m+FYk/iwwp1Ts86xHDK2Ibo59YnnUy6Jlvh17DwHhAxoY=",
+      "salt": "6nTiDJ/PKWgsHkh6vpu+Zw==",
+      "iv": "uhvb/kdABFpxwJTz",
+      "originalName": "MHC_PMS_SE_Case_Study_Final.pdf",
+      "mimeType": "application/pdf",
+      "recipientId": "recipient02"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-11-01T15:59:09.446Z"
+  },
+  {
+    "id": "a0240207-235f-4c90-808a-ac8247b9d0a4",
+    "name": "MHC_PMS_SE_Case_Study_Final.pdf",
+    "storedName": "1872f323-e9ef-421b-9aa0-d371e5e2e0a6.bin",
+    "size": 1873403,
+    "encryptedSize": 1873419,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "U4fHp0xFIMEhvWF72+C57UzRpPTwKxR4WfQaq7k7OJt/Lc7ijMhDKwlP2gkRi/f0R3fyNAVwWagdaKS/7Mj3vRRl5iQuu0flBp+3T1DXUvUxeMQMtU4haBJ2GQNofFPFl9ZfnEpY5j+bX7CSh/OmTVkyqWVb283x8eDnWbIUCiAYZ2q8B9ISylX4XHF1hypl3yBy+SXC/gpj0pa+OjEJkcnjrkkBIg1+NBlTpyp0GOfDN4AOeWWl6VQzoAF5tkPE616c6onKavUaek7SUPhqTS4jOhjtQLQr0mWKW8O9H2cZlXkE56M4VoGb4iE3wqJLWd1LRNCTlxMw/B/KOBdYmhkE5g/+1h3h/d0AFjq49ADxzTgyhshmEwN1asKwQ4uSFnEBGj/qGHJ88Wwyul07/pYlDxni+lIw6JdwqrDaSQgKpKYBL/9SOeiAQTtI6tDY+CyDVbnFQ1MbzOUHfeiLshltDC9EULrpNv3LY647OVAnoHZupks2kW78UyHuM30zz9WGhVX9M2lGStMEbrmQHtdqzNmVh7ntaS7rug2/Bo7GKbA0rws6dC1+eUs4ZKUpdMdudpmOu5ekhWxyBd2EXJkLQU8KO4wnowgE46kTHmOLdasZ9tiTCln4Ya8oUHk0GRIOtNYgHZeKJCmAREXo/XOJyn+V3Fu3RFX5zNlY00+GmGIc2MfveBl0WW9/BAPZ8HgkMQd6JrHz432QEg5APJql5QS8IBiyRKMrospq8GfoRWSp6M/gBjNEmTIJ82UwxVCJPTjRxK4quNd9+CzjlAyM0w5sSiAALfVLTU+juKbTRWiCNy4jnSnOCKVpL4Ug5S9Ok/n9R9BHc1/jzNFMU7IemBLkMaeB0ygdwzXvBr2DoVeVlu6gZ7mm3nPR08ErGfn8std7pd90PhhvSiuOz0RR96EtdV3fXl1EYeMSxWbth0deUomAB5wyCaddeqnXJHuC98pFM6qTeQK55Vl80ZtytuaIvZwBL+1KoYM8/TN+N0q9hEOW/fpP7ceIcd3VtcKG4/gNUBOvIL2xRtt0bOPsjz8Q6fAhfSyFtQij0OJL8tLPwS85HqL/mFAAqAa4mYVaEppj9ebLpkkOJ9D6OusvNkCBHVT625V2KEkNufWzXXRv+vXSCeprJys9S5mxAQE+LfqocPeIBpAq2Bk6RvcSeDeYBcr9kv3e8WwtHkX3IR+0NUl+ZF8NGRf7q4fBRS6BQtgJ50uTi2a+r338AYz05GccXsOEek+1jk33BY4totjBgwdSJ3Q3H2muSjjjTlwEDTQHGcB2MCyfo/vwoZ8HNK2zmPmbp/ePD66BF9+ctS6NL+bfKxe/6AL1JDFV6RwLCwFpGxSLKrIuloCdeFNySaKTRPUiUdpXJg7yb4NGTvNiNxBoqzCdp6g4tqQ5YX7kEBwPFrO07N1StTJq5IFTnnJkdj0zKHSI2UDriWs=",
+      "salt": "IiADEjEWLPKg186XmO0A4A==",
+      "iv": "/uHoXzSVTMsgOzdu",
+      "originalName": "MHC_PMS_SE_Case_Study_Final.pdf",
+      "mimeType": "application/pdf",
+      "recipientId": "recipient02"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-10-30T15:52:07.174Z"
+  },
+  {
+    "id": "ee7f5aa3-a643-492b-9397-1b901e84c9fd",
+    "name": "kyber-test.txt.txt",
+    "storedName": "e162c57d-9fd5-44c3-b4e8-336f581dca5c.bin",
+    "size": 46,
+    "encryptedSize": 62,
+    "mimeType": "text/plain",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "oY/lM2F499BzMGB1el1/6mMib01C4DhiAvg2DuZloQL6XfNurf0UZ7rnIoGhrutREQLYabLv0yrhKK1luwsYeZPC0++z1s6ghJ56TKFWjxWpJfMvLOy9y+rAVVbGl0QRcQTiWooBtimXW6otjh401/moiSGRxxRpQt1h/i5o9uBHZMNS/J7iwVLOt9grk8x4rMWS6qtDzjPp+nHK7zJsPTwTDoJbFx6DYClbBxWVZKE3uPSvkyJaLXsJdaMqefQ/A/wK+4DQN7vjUbHys5n6fuTU1A9ARJBxNs+01m8o0kD8lcypn0G+o+GS5y/EMGh7c2PZNAsieDAMjXI6Zro8VQdLb8sybAy2LP4B5tWXi2nFniIRA5EG4zCDTl3fTXboExCF40zMnKHMf328iY6Mx+b5GAOWGInQ1/Ddx/IqCDX0oKqBxAVlFjL84n9KBwAaASQBBMZs8brWSZ8B2gHbDfrLng5UKWCyZpFMNUVdmbX2tv9rFRmcXAPI7miuJOjhuq+FVNhzvffMdUAUpS9he2l6fwP2YAbJ7nygZWnRdqGKBmQfj46s+HNwdcE4lfPjKX1bNDe4hOjh1E/xB2XYIXEwGRk71p6FxjHvw+bq8qzfCF6nVU0nn63eU97+FwBnqNiN0OGyHbBCFJmLwaE8ELpPRQtowbnsz9JDPeHC7DGG0+hfrjJqg5sSOYlwCHHt4F3YmEpcFJx8GvExQz/W3qg37o4ocbmQvlduAYYL7YVXdZqaN2ZbxJXwccOINh2bDrgJxQn/Zbxd0IkwGisn1KZT46HsK7fH56kE8CvuvT8EPjggeqgpAJak3BDPeyebJ8dmDtjJmNDZF8yciXIii7/SIGnuh/fVjyD2/JIkp66XFZAM7clkLIiFzhwJD3VCOZ2bGB0mIp5Og4RAJmE/AqvmOSdczcLmHLjj0PITWwPp2r07hKaLvfPIRpGW07NAMcdSNzRnqtDANnk2+U4yhmSxzxgOJ23y360QaLn1hiZTShlaiEJt/37OHRYOblkv9XvycGK/LXe1/KE0nUpHZRX1360sA2DEtIFYEhhnPD2Vtz4725HWJCracpoweC27o4dsQFn6bcpPF4LiCifnCjjcZdO1hhNb6fR353+2YSO1hyWx2Z4OhOhV/sUwSSDArPLPuK9qbERrGXdvRuuVKfNpzyQjm2VujtLFaUrKS/7jqA1SDCIR9qnxXhZbW29QKxLbD2GHhtWQXI6exuj3NGp9msF7echcBOvAcjcPPoRN43iG572yCuu6y6Zf1f0raZdSwgOHLIAr4e9VaUl14OSh+0H8m9JWJEkHqNvZ+SbIPYWCbf0P/XkkYY0WuMcoifTWt13JtTIcsM2KeGLMtiBDrcwDD12l7rpyrVvkDiU3gtq+mTU+WvkP8MkSNzDFDAXxc52Ckx266OBKvkPTF1fLmSVgI3O/AJv957FWR4M=",
+      "salt": "eaW+xoEi0DjmpO8WqMeceQ==",
+      "iv": "e/zEiALs27SCIJae",
+      "originalName": "kyber-test.txt.txt",
+      "mimeType": "text/plain",
+      "recipientId": "recipient02"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-10-29T16:23:02.443Z"
+  },
+  {
+    "id": "d21cb14b-63e2-4eb9-9173-4eb0b9df6d9e",
+    "name": "kyber-test.txt.txt",
+    "storedName": "03b7bf51-0b6e-426f-a6e7-5dfa71db5590.bin",
+    "size": 46,
+    "encryptedSize": 62,
+    "mimeType": "text/plain",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "LImUFYgaAQMobAGuw5X/FlV5QlkI3OKpCPW9JgJc8GtZB33tF/xmH9VtksVUYxcfXi3ldLQ61catDuK0p85raAWaQGzz/im0SyM6a+Ajs6J3R9mSHfMTtOO2OgdkpSeSL5tIkz8N7MAtFNZ8RCmr9VfDRJIhDL7ks67Z/DkQxGnKs99thvqkvgb4I4bI1AN7rnjPnpeqnOjaHxy6NdQ+d2B0vsybkIBMg55TyRCfaXZfiGXtx+fouGoSO84hvzm9y6vVMr/3YcA0tjWwKeaAWcRtqS3so8uCAdp+aU1JG/zItE4VUr+MDk2NcRhMLYYc7ua09HddP13M7uBltDKOh+aTUv/bSn/v7Sp4XPTD7JjyRvm09Nmky8bhq91lBYRU1fy2EUT5OOC89o0Xwqt/C8LFHv2V/HOxRLZxmEP4SIayAqtgnuw5vNgCmekRWNlxs+sjvnqQUMIlDF59dQmjTWsEO4rnploorNj0aJFiO70HufM0MhM8iwNqZDinZEgsDsWEco0JvghQg/VW3PLtpJnUesbpd07eQ95w9pIxl6mbpMbvC90gk7ZfdALS71df5m9zAZpQ3kTJv9ITgfLwqdFxbvHgGnJz3J4WVfGz07MYBVQ5juksAzyu5ieQi2kwK3uNY3IKqyE+UI1K3+tM0E3vFILNV41l63QXR4oDaSAslUC7dmU9gv4vVxVhfyxwnKNpoJdcU/a0ZJ51hRbJjSWpha+Afz7OLOuAHaOy7PPuR0pCbPLDM9JJAT1MVhivF95OnjxmlQgEHG/kq/o4b4L69nmrI4g8yLhlcRi9ItvQLwpb5sZ3BS3lTZtn6HAOTreWDQpDzoe++1AdVEdNBdG9rMAc5WHbFxF+A0C9+9L53O3SkYIuI36LcTdP1s2slD1FuAB23+fXzxuF2URcEqxUHeWTEr2HcfLN7XtcSyeeShsmRBcU7fTxRqmpxgwNGqr35u4630HIQ9VwBO29pBTZupJE3mC8XKuJN+tQj1mw5SjB/mL5xDGuLKrWSA7/FAOxDZ+h0b86ChxA23zE4L2VvM7KE8hMGnWhqhqslec7hci+1a/hmN/fe5vi9kGNQGrq0592cIyYjHi6YEJ6AOC6LOYjCnC3xBg6SXj+YlDCV2LQhybOnw4zNcBaT42gzoCTqMf4HHt3qG5uNABrIRL2ibXV8pYivvGpz20ZpFXsWyj0V+vk/yNFcO0NGclY7LthTJ5s9pM3WIO7jzUIX9Q8p8cUZ3Ms97pS0q+EXHxBzSDFAltl0aq0rdFy6HqtfSQxKysviGYSk1eYj8dXQ0XOY+Gi7Q4n537YC9T9HNYUzmiGP9aHNCedMzhYhPa8vh6Xl8g0cFu9ktbbi6KTReqo5a8yaWYTVd/mAI6hdySShqVflWLM6HwrUYsf0+Gcea47jHlvHI+G0fAUJlG+jpn0UP9xJsMgz/DIhH98eXc=",
+      "salt": "n3gmoos7SJIrtS3HD1pvwQ==",
+      "iv": "tGpM/yqvApspu+fh",
+      "originalName": "kyber-test.txt.txt",
+      "mimeType": "text/plain",
+      "recipientId": "recipient02"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-10-29T16:21:16.968Z"
+  },
+  {
+    "id": "c32c69ff-24c1-4f17-8710-5239b79df01b",
+    "name": "kyber-test.txt.txt",
+    "storedName": "35ab9111-918f-40a2-bcf0-b367e07ca253.bin",
+    "size": 46,
+    "encryptedSize": 62,
+    "mimeType": "text/plain",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "ARRu6GTaoWqFfGV7/jdclan8diDI67a40tq6x8EXQv1mEutZwCiaDs/wtenKHABm5e1a97nDj7cDSAYWwoorFhcsWs+r9iy+llHNE8Bgw4qFhJMKNR7o5+P2G6WOHdzQCYM1tHokWyNvhkz5jt4R5AaJafAPWQqGBCpeNJCf1sLBnbq96P8Qku4QDH8WhmA2mUsHtTZlktC+7hIVjwWZMLlHdFiXFLqu1wmdpqtb/rsODqvDfAiEvcBlCOf2rf5lx5nKpPGCczAy+RQ+HAw03iOq7MUxidAqFuM8t5b/ihPARXku4yg/dK+QSLf3M2joM5fFXJwl0PPayCGrHz9RWxQXI3jMD+fz5oo6w7ZwTGGJnyMTbyoZfhvrNaXNS5TIeBr2u9R4JBpsX1ncLrSU3SqbNp+1dnUo1Xf7x33P/Q44gd+aLa4ZvDNue0vZ7vrEgaYkP52NVKeDL8MlLimYlvdY5ijioSKJLEoyVC2bQnl1JrZU3pV3gdykYIYNkjLG6E5B3YkNtEbdv1Ur/GcIREBuGUYBeEEwXd4zU8xGmZ7c20JrD9FC3UPCl5s1QIMn3fRRQS2dAw464A3MjWDWKoIktagGWy/0x7OFeBzU8Q5DEaGdSI65+y4Eu5iVIWdQC6tXIdlyz9cS9za6wcskuPaT08Omt1Ta4aQ5lzrloC0BAEsWHWF/hQmqZ13O6iWSrRTbmKoe9YOBxhCOnRmphRapKy1dQ4TkBntIDD4s/9jBjVuU/zPDbCZiA6pL0NZ9H3QAnQeac2r9FADcnw0n2Yuu7hX96Fb6zu/UsJNIuDTkRygAN+3K9wzMFtE2ohUYDj4si7HbeEwwGyVg7hjcgM2BDyTC71GqjMcNiVASRAIt1GlBoE2sLSeBV+SO7G76W7zwNyvm6ag/U0y2YbnfXRWHIWKvk3UcwmgGlBpN+BnQbzcl/ZPhoe0jVMw9dQOHo1W9DY/0wJEcqqCNFj7qgzfRk19Z1TnOAzlTFq03gnGJODsSfc96xMDNOxOca1aQb9s5ylrN8iqDhtq+l8UnEI/DvksdsjBe6uNpfZTW+zTImTxFT6u6PGgOYWecOPbVmWU57fC9vlq7U60XTOOSe03kswrUR0hE94YvPj9qGMhhdzzrocZaqLcQOGSvCo+5YcwRUvB5LdzDFIXqEdNqsoRPjhl074BG4h4CM6IEfVFWyg88DRSEsr0E4UYguefPas7091gA+pH2nvymSnQD/vHFgDVYDF05UZmUrKD9Xq1lVAauK4TZvI0aDIG7XEjmH8UlR1yh58+2Q3tPjO41aVfMBWW39GFf8ZHXCiNGsTRbgcmcOAvXBgowX/MVg50ReQOP2KjYP5hfZCNeNwzeEfB8V/xNrC2pXjtQd73KHGIRpd7mhicOJYfZJYob07z/zP3u3Ta/uQrvsyqms9xtNXXbNwou0UDN9n4mZrm7wS8=",
+      "salt": "+LBimlo0AlNTP5RTDCZxcA==",
+      "iv": "wQ4Hc1bdzf9x2Z/r"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-10-28T16:21:07.268Z"
+  },
+  {
+    "id": "39a2a9fe-ea87-4ca5-9b24-fcc1594f3fa4",
+    "name": "kyber-test.txt.txt",
+    "storedName": "9492c4c9-a0c4-465f-8071-9377119cfe79.bin",
+    "size": 46,
+    "encryptedSize": 62,
+    "mimeType": "text/plain",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "FF7+b7tWYOL0cMwSV+/BzJlCC4c4dOzJb0shaRy7m2aI8tL0jAw1BDP8Wicy7OtwNpS12X6bA3wPPkqsfm6rfK92QlaobdOf90qk3p+6yUjL/akLTdvooxzFRL2BJUOmy5Qva16/DWez24htUV2/qWzazRfdbk2ApLlBvQ1dhjp2cZHYy8wBQ5BmJEkamE69EPDNPj5lRZj/oyR8kS0Q9ZEx9ZCO5dc38/vOUCBzKfdNQiIg/7gLsfjY4WahEYE8NRrq8zTbpZYsI8Zy6nBtsCWuD91mBlNFdW0lrqvahncIoXTkxjCFnAtuXv3NfwrGkzo4bL6ihxjh6eD9sVVz+WBGQTuReL04w+QCBUg82gcsdYbWCgL+SIVo6SBOsNEXwbCRTK+Tv8aOgw5aZGBJDX7NRN/NYmQGZK5VXEp6HrSlazfe0JvXL7sMOh1zfhBf2PU2PHFnOurT83f1LimQfunodSIhpIrth53hJn/GXQkfEtRusU8yIevt/274Tr5EozcAuZzO2dLvNdbRHk/qlvrmEuz5E5O2F5+rvL0NdZkMWIsEr4J/xCOdlLKwFOs7XsyWpWaOrL85DDZKj23eUxBbQU0KKpATuRFemkssqcM9Kfm7GdgkifYnGv1y7kSeuEjk6rXXcGh/qEAN6av7SUo/gMPnXqC6C3zK8LgKit1mFWxdtUZqqOzPnw9Onq43dSLHpqOTq70eiqETzF+N5f8UP/HOSeKMjcSN3RKSYMIpxeiqJzRmYhEQ2YBYDtrIo4fcWnTX+47ncrh9ZyN3+tZOLtly8CHUt9qias0+HDWLpVKXdps2hoCTCmHzE3YzWr8EQWCbOsUy45v5EDL9r8X8GcjCRf6HDZwVKWBt+RGzV/JSrOOr2QxBrd0xB5p0NaxgCXlJ2AYrVMtoNKpyUnedxcYl/KX+VIJEVeL4i3qffdG4rRyomdfEpKl7gmNtnb7zA4Mp/2di9pTzndnKyS8QygMYXWV6ep5wa+OeIwPyuhAfAzT7jW7V1etjGlAJJ1u8B8oDWNnRAN6f47UvwAP1+TXsslPwkKzcwO+8pZDovQ3qEFue22lbSOupQj3/4ZHEjexuC69ahLkLtd5USTQzMMpqoSgd/CXCHSTrRp6z5dKFWmc1N5yPQ1GqPq+qS4YcQu9hLXSVSoNJnH6iT85RmwE4Pl1DNVwkfMrmlKOtEWQ1PDOaFf8KaHRQRxBI12i7xPcuPNnJiHGHYplGbHpkSkTQP1uLhlMxMDx3ue9guJrb1Nf8lXGQ82G1w67N0B5hvy2ROpeGGSBQuxTJRkw2L/0Z2ZfKVEvERrsseDrDXbUgYnICOdbg3Q8NIb1ePBwiQmrHydkM8whJ5/lpVYJU3GU/ztKdPF0x5LgkI/yH8jCURVsq5B+evEdKBwZZmY92mhCjO0tdRzMIFV1J7V0hqzecl5I/fA3p/jxZkVk=",
+      "salt": "02yh7+RCVpEzFJ6mV8vbMg==",
+      "iv": "THS9is2B0Qon35IO"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-10-28T16:18:23.327Z"
+  },
+  {
+    "id": "eb7e0e7f-8899-4841-b3a3-4f4f2825e6e8",
+    "name": "MHC_PMS_SE_Case_Study_Final.pdf",
+    "storedName": "a1d7cede-bc23-4ac0-b5ef-96edd13abd34.bin",
+    "size": 1873403,
+    "encryptedSize": 1873419,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "8SUCN2YqHURWQ738yF98eM/iyocOrD7CWdrlOK6Pmt7kDdMR0pXD80JcLKlGywgrevM0xkBs2Suam74qqTvNGBWWA7OlK74YeGy6A33IPGdwksnY5HY5zUVz+52A4sHXvnjZ8tgpx2qjG47SynA5Jbq0ksA4tR10UZUjonwyMU8blNh02IsCOg0h/4URcf72W7HlrOgzV5iknAVga+mswki4ApaATdsK5UlKNfSLf94bkpWzRd5Rkew3U0VZusTd6tG6n81zgUXGH0OEDPytIuX9Y+0Ls9NYfpKCpoAxPRdpX5ktJFqV7BSio9QJddFwd9qM1DlHhUfV/iTJkTaxfvjJau1ZOynyZVj2ZifcBtAUwJMhbBNrkXUZB5YMHfZjcEHjqzxllrWbcsvs1KCzt47/wJiXOUwrdS8Vkgm2ngYC4WpT6QKe2z8oyY11Zg2ZvFF/PYUU2Hyn6OGOB98ZDS4IoM12Yf75AcGSwfUTnXTd6Y4WItugRjycZ1ltkfdhScnPWkItjQCWAyyCCS2n5TW4VriShy4VVGxfQjtsbkgxgG4VEe/6w9pcAUeKGFx0r4FWHhjiciJjA0owIJWUgmDJnI0PHtPInloQ2YGwWRD/MpoMdHHNOjgzpJn+PjG921aSfnJyVnyiI/a01BQAsEI+8hfz/t+My3+DDSZvTvWYFzwzT93Vt49OVSbEYd6gyaNPKnLcW6k8YiynT6sDDWUt97d9zxQEKJYmA6fmVmvOIRY0M5qhBy4CjJ6SAK185kx7oOFu3Q/CYhGiQLfogizPovLoaOfC7WBycJI0t31PknzhOQhfSryLVCN9Vbn/XL5S78fZQvJP1HWtSoAYF4UWpjHON+QMPfMPfVRRkIY2cpYgLMn0B7NEZV+O+hZIIaY37TXViViwEpSagOF1NLDrwQcwhtnBOs8KPOVTZl/SCyIXiCpmmmOHJaYOXk75PjAlJYfZhLD+zkfJ/gK3WaPWsQUUF0P6g0rg2EV7RdCYKUU5QkHh4jHbDfjG1asf5XMCTLJ87fKAk+obXJ4WEHQVnYxpB59tSkld+4xYWPnuL0srDERal08i3KEAnIJdDN4K+EgiUcrQCtnfgEcUbTIKZ558QTU5Il1ZVdUprZ8lb73QvJBff8FJdcUxyoA6gd8HXutD5849vv15UnUxA8a/T+toEri7/W6d56wdnLx8MP6s/XRHlEETOwbO9aPIf24F8COW1OZWsLrUtT+5mE7L0f0BmJVEkF7xz23FbVfemYceSmFQ5f1I5Q/zGINRWd6jCvTpOmZvzzYt4WpSmFgPNrVdiquJGfxAaYO/0XZsPh+HEhWWJ0oGNv3LzQ1+SW0KWqgH7Sm40odoE69wz5MlqPWVM6orXV0/bHMSPdtxUm4oHaAm/+yQlF5qThGCbsYvHsgTiJUgVqkssypw00lJd4CfAlUwKmFgLr5W20E=",
+      "salt": "gSTpOXtaMkXvTps1VAShww==",
+      "iv": "sp5TBbpppQPgo0Am"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-10-28T16:10:46.254Z"
+  },
+  {
+    "id": "da4004ec-0ba1-42a4-9011-e4d1dc114b86",
+    "name": "MHC_PMS_SE_Case_Study_Final.pdf",
+    "storedName": "55dde018-caf2-4041-b6fd-61177e16c6b4.bin",
+    "size": 1873403,
+    "encryptedSize": 1873419,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "14CXEJLrsIUn4M0gNc3jV0l0Y6FXSz/3qhvOlfN+wJ3sVWdgFR+kvPWG3rtIEZ5PIusB8AULLDqsyq7sB7Tehx/AWMjg0ZXHkD+YXxK2seb3eXNdNPTKhFVdCC1ctO321b6iiAI7w+Mo+KKvumL/v5CvW/QeICKK04rhd0ILEPB4Le+cSMA2dP4RUx4DjxkCd4eq1BqUK4KL/yLZ1ZWU1rr27OU2SOlAdIItaA0TYi/fTm4YPidK+dM8QYXa02dfj+woXe9WvMTiK/IYgXvMvMeZ9LY1ZHzbvGeHbFczBv3416i5OU/zBtqNSLWfK7vgeWmwgvLaL+tqBU2hbHggbWs+39rM3f317Vhg26ZZ08dF/Mk5VW/6U/gjpDbo1KK+DPJwYfSElVdsPCXojsnTK06rvy/mHoFws+HApvtPNSsJsho/+ePsQVtypNFHLHJM2tLFX9anjAJfEXgo66sOs3QAp7Ptne5awgN1jDOv6TPUPvCj5k3C0d7p/qTIf3gxmWfM4J+TQ6X1AX/5zzy8rSpkuMaGNSA30zqSe93TGXYAmvRf4KIXxLeX7TohVpkAquYpYMr7huVq8Sam8dxVqPwyDjfd3Sfyvpp73X2qOOi3Q8vO4kYvoZML0M40SFVK2CYwiTZYngSHecPTcK5cjfKLoIXq9f25mQYe6lqNjz9RFNLFbZ2N9GjHhIGpJ3j1bc3mnrTqpjqh2J3GXOni09qV2DBYT5EJsAI7w+gVzvFOTmI06injGzQLLpJJbJy7U99Sd4OgFog7AvEeuN1yKwPALsP7HejF+s/cuiqLuuCCXmsfceAHmZJGFlSm7Xaq/i9vqQWsKeD99gtJlLxKyEx2q4c4+z6eIn6e5kyfHX/gJskGizRVMAvASaVDWWce7mstTsoMdFWZCRxZXRbVs0Jp1Z/q0mOWWAsJPEI4s/5PEBFwMhKU2ww/fXNF7Dgrv9maQfColyWxpGEoVFmjwq7Eu6mbPWkhgOjGwSvD1opGRvaWmexh/nJNMQYEeDKwkiNTBNyVctX178fUhnl/J9mZaCYCzTYJFO3ljhkqhjJrrcILsAdS32o6C+0K0WqVGD4/LrScDO24rcd6axtY8enVLoffvGINerTnWxcJxW9OIEwbkAycm8YMNGsI/zwBwaFwb0aj4h8D3rgH7p3IX9frGiPN04LngQ/tGxmYymv4fv9r4sblckw6uT9TlSHxQUUbwugg2CsWtx04XfZLf2l+cbZbNnQx2eZp+ZSZz/sgOwZ1DOw4CmHe0YVBPa4WUgNg8/FTN/wGzUj6P/oy2OTS6sKYb6AaFncm/S5nsAeKv8eQxakr65D/5Y67qH3Xl36A7QfNrGPgVFidyTn8/2S8cCY1J6j2a++jfjWHtaVMbDERIkj0jJKBsy4dLIotOXFxzor3AeyRmUw04R701leaquFTDUYmOQNWseSfhjc=",
+      "salt": "qE2YkZJozS3Cazq1LPI8NQ==",
+      "iv": "2CplIKgczC0C3w6r"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-10-28T16:04:04.191Z"
+  },
+  {
+    "id": "7852bed5-f28a-4b81-8048-62cb9a567da4",
+    "name": "MHC_PMS_SE_Case_Study_Final.pdf",
+    "storedName": "31156ec2-0ca5-4aaf-aae7-76c669dcac84.bin",
+    "size": 1873403,
+    "encryptedSize": 1873419,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "BL5ofFcp8taUALGYNcY2cHGxJW6rS6oEYRCqIOvgA2jKYBBY8B4QafELjw6tCELbJmuPNDV/kxKECuFVSUH4i/JgeieElD8RRtAqi3OZ1PGdDK0tbyjxi/Vc0HLU9kVdUdhCeR7ga79e2gC9sT7C1S23W5RZtRWlqjpd/mW4KPMWxfPXqijuaQmEVTc/8EEnUT4wnGctsiHwQWlXfWiPKK8u2Rdeprw0KzezOcB9vMx49SWPeT2WjMz0/zpGM5AwdmzIF16NJwijkm5YW07D50bFTWIeD6bje4g/TvUjk6r2AXHgpgGbPzE3ES0p8WhbZXqrHGao/UwbALiffZJ59pbyEES6E/7V7g1Fcq3X8iXLvO4WjeszrAcDcsznRVLJeyOriEfagezimF/NXAvDlK4rem1iS+Z2+Lsv7Y2DAq9i3mDkPwYqCDYH8p3/sNqIGH9ly1a50vjbmznb+Ws7Xe3iGiQO1VK/pRbX7c35dykTaKwMxVE5Mvj/nBxPyBrTxK1nB+QkqHLsZkdyO7twFCDtbvgSPWEnioB6N0UiefInZsUzDa13/0yAsAWHKNsKdcAn4Ia/XTOW1ODT68T6oDSVBbcQ/DNtJjSmGbOvzySGIkHWyIaJllK6NdP18O9KZsh2IZnvNlOx8nYj+edL4mGz8zxoSQ0upDjiU150g4NRImwpNYs22FWuspTI4Sd1EyAivrOuL3f7QTelAYu0aKV2NUKNyWjZr/oZPrXUW5WHbZ1NcVGbo3lYtQx4dziu9vVVUsmm1DeAv/+pX1das5PeSD/1Ah+wxS4XvMJ/BzM2ZSQC/NdIMRv2UToUP2bwUoEWlmpkj5FMsbzWsMVft8KukPxhZhHQuSn37p6vzaEuGfbtps8tXs8NdV/dLURuyruRobP1ZVre4HHVecMK44+Y6YSQVROVBpf7y3YzMrv2/umDPHzPguvqoTVjpKttTNmRLapwy6qtkj+eLgA8idn3GR/huZrdnfVRS0FOGDJVbE0pMY48jWnZ/9QOlmlvKqqDZV+6vJGkIzVOYW67ln+dXh7T12YedLqV0e0ivqRrdNjSlSFyIKj7usMoACXYUPyEQw/3RoAdvNtzehpuRfGq5eq3DToQc0dhWd8ESwRxgfKaylwQ3TPkQJ+GFG5JK4TbLs4T03AJ/Yr+0znK87xh8rwN5WykZ9SjoQV4nC2DhJ9R6oLpl4Upsynxtq9SJqMDTlwYiMmltnwqWcJETCZQUTEAV0rjipHcLQgRTMuQcFHlvjSrpL7s8tXko+I+5paFbB9TeroIfQfrTshRRaxgczvr7+wsN1K+HqCDePYfD4dqA71sIY1Ev+k7CUPScjv3e6pzF1reLaUype9WDkatrrqcOesKX7uy9ijErfA+0HZe8UA4wq+Wh09J6yVVJnjdF0w5AKRiQsFaASPq/tAAGlPMsUI70w+b974UP5g=",
+      "salt": "LWkv4PWW+eKo5XDhX6l2Nw==",
+      "iv": "jJdaLcdwc6Q9ypgQ"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-10-28T16:00:42.333Z"
+  },
+  {
+    "id": "294ba4b0-de5d-4a57-9dfe-ca649f08a2a2",
+    "name": "MHC_PMS_SE_Case_Study_Final.pdf",
+    "storedName": "bf5e36a1-56ab-47e5-a95d-3515e26868a9.bin",
+    "size": 1873403,
+    "encryptedSize": 1873419,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "HRo0XB/8PEtmtHEiqh4cumbPi0TwTS9Hjx74cgdA8CWJNsr9rjr0yryJU/a4PDK/YSL75vPZrdZMfWM42/ImWUJ8+kBJNR98Yel0OpUN+qxzcqCmkfUEige2gu8SHeneL6fdMk4dLZUAw65ooY5Y/w1s6Gz+02ThahjTY5x+92+9FSJR5k0nm6Va28Cf8s9yfzRSb4BgjK6+7IGvKB0eDq//rmARYbsAyguNRFKRshA3LHSzObCpfClphhxDqB9TxEGjbQDVLGh0XpLl13oGp5wmC4PZVC6cKXTaWbtiqf3h2aBRdRqui06q9wqBhj79CM3Oc0hyUPRHFxHuXWdrAdE7i5CEkgfj4Vbc3UxndIj6i1gMBKgWMF7BG5gtOK+Rg3Ynehe9OpXYkIud3+cy1tnoyvgQ8RpXZx9UA6XLf0mnMTaQFWhSPkrfsA0qNEaI6q9nDEAgybWGWkciPS5mvIfFLEY4bQNVnYRkJVZneSUTk/faXkDAEzN3tEuVJ3CuBnLGY0MpcnMcFqoUDoQVuc0rOmqkV1Rxm+kuHyjmfepK/vQ8rkcEgHHYou01Pm6PC0/l1aT18Mnke8/gDTX929NQZX/nm/C2P238HWdSNTP0217bybiVzJzPwFmucrB2Ky7b2bsoj/TlKHXlLlsN9TBWpCJbLm1PdKEilh2sPPDvmEY7rMiHQ9icy7Zd/xkaVPZiZP5I7bVOvNICnOajYX/N0zynSusFVbdVndhmVqWtXLuZnfIrqMFDMNyUVXASjGVwfnlNlktgkhAcKxJquMie3+OUjb08BwLMZ6dpSvMvI4+qG0GzdTOqSbwNFBNVWJVw+/XoBnG59mGpiv6F6YlroOQrWqr3firqRCXdwmuRktLX2m99tITCOKqWOCghKUov7Gd0y5QX4Vebs2Yxajn3GlkhKEjPXgIoEev61c9cKcdiZU/4To3NbueNPstA709KCluNkGKiDuguMxwF++VaQcpWOLmUrWeclpdHUKq3kfYx0VUdvWc1gXTZJpzBNZFCJJm6ZeHLgxzEsd6W4u+p14aYc61x+gVFgbmlKVfU5BYQEeA1lEc3UHxpU6OIC7zUaA8QaqpKmuemwjAI9kLPpg/Hw5QYMYeUs9bOHXm/4U9YkmpLjImLXnBjTe6EOkCQdmY7ckHCLfAjRsXnI7aLiklBabMDXn0v6pUgZnGXGAi7AZW5+ttlI8d3Of3KTBBn44RrZ29D3EWYDvU0pAMGAQ19XmKX3wFgAGnW04Z/LGqnaTtPybYX/JTHBXlV6JRabKfH/e9SaWN3prtrCFNIrmTHXeRXaVvnVeI94yxyRCFdA0ZClAjLrrheQA/32q7uc7H+/Ip5NiWHpP/MrhTHA3obB5swBSOG0nD3cylROtStguzrgxa77U/AgcWTos9FZrVh/l2nhHCXsqYoP5EgG2aqMHLC6mm94CX02S0=",
+      "salt": "fH3bczIkSXBcYE2rNzJPXw==",
+      "iv": "0V2onPF0X76CelIC"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-10-28T15:40:22.078Z"
+  },
+  {
+    "id": "1f8c71d6-9032-41f8-adab-1ae3dee41bc3",
+    "name": "MHC_PMS_SE_Case_Study_Final.pdf",
+    "storedName": "f0b4064b-8e6e-4c34-a2c1-213af0692c94.bin",
+    "size": 1873403,
+    "encryptedSize": 1873419,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "lLOt0ZR/kviAhXIPbXEr3gv4LwDlMFIpo6hfw1ILejtigGQaKM0mjZAh69fN0iaUrI7O4SlN3JQNz2JVbNWxrQG6tw6gJeFQiTMKtdw+UMdPf0KzVOMbih2aJXLwUeINKAP4GgkZUOeFLwvBOnFLM6fIEf6hN0j8/WiNdzq4hbNiRDK0g7D5gDZ2cXNvuM6JAT/WsniJ6Hv+Io5gGDblk9fUJ31Xsr36DiQ2juKQF7+6kzeKcLFpeIqhOO9on42eQn30ddr5zE1UnYrwmMScW2xvbsS63NjYVT56ZRBCZOoRhYK7IaYuzqD+SOjvs/qWSBraUR82tPB2OMxkFjuGICIT+8VGEy2QpayMflwpPU8DDE5kgj4ai+bcwowy/XQKwAlbvZUan31uy/M7AgfuFfaZC4HrpIDzVY6DaDZVUoPyq40uhGgVoPpkqiSThQfs7eI1oxdmYtUHZIDl/gcjOe34mMSwXIhifM0tBEzbT/VRykD3avyQIqKtXweJ8cNdfzTqWQCrcLlKFFVpGE+I6nYHO2lBLmvp2K12bhS44FzfrdiHJJ/argHmGu1lcSwR7NbZSO3JW7yYiSKcaSvMiTxO/FEhkjUZ9u+ekpRtVSsJygsyEKcJ5RWPaZYrnc1i6mmN/xoCd2GCZCpMKMAZBDgiLEhfbjMd93RSAtkXNgreCC5JJPz7az6s2S9DU3TL0wPHre5M9JfxAe20y0NphfveNmNbytqkNGikAdULWfqY/C5bYTArWs7QhM1q/MlXU/TH7CTjvzHm/26JxiUsS6tg6Cod4/no7NFpLO5qCbFfeNUhdBcq7rtdavRG3tMjxLgvDZ+XrDEEew3iug9cc6aKHEXX13CmekLX8Rk33ESmB1o/JQb0ukPlVgJknWLMwyWpKKcnKyOHBK6TQppOOpjyl/pH4VnkV2eG8B6E58TVAk3HZgDofY2NjiNg010WUQnNf3Ig4xYiZrBPSnvDdZlJPPJpoLRlRtgo5kjyQxm21W8VsNrcSrbDAYut4X6Rz3WSdhZ0ByWZpwJPXL6PYCq6i/o9aLxQzUfQAWx3Qg3A0axTGP7eVZ0ZjafSmqNFQcwabWJ4/xU73ZfZ15GB7CYWZmqD6ZdJUrKm/uq9pIPgiKhthAqABZMOpFzOS2h+NjHbn2G4O+wCKkT/HsZ2y76F/mAGm0aTCMF/v4Wmzcy7QBsv/jY7bBVTajzPYyxJqoZ3XFjwjzynGt4DP77KAdlZPEnpJDDaFhRvx7XFK79svN5FbQl6Z4QicmeD/g6i4E8XL/32XMfRyp+dB4t8XqZ+OGOKng2a8YvL+rRjsNAQCZz1uG+eCYH/+V4Kw7AJLkYcV1PqANcklSi2AgijBLcjDzLAeX7qVLQNZ1wNsygc9AaLQccRjHbHaNuMdRBOK0Ui62N8JhNIFoHPNmD5n/FB9D60uhlvvbv+WjQCAhw=",
+      "salt": "8GG2gvjbpd9bq/TYXG8DjQ==",
+      "iv": "RVStuHChxg3uM+Qv"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-10-28T15:25:55.921Z"
+  },
+  {
+    "id": "93c5db4c-d3ab-4639-826f-f43a977f28fc",
+    "name": "MHC_PMS_SE_Case_Study_Final.pdf",
+    "storedName": "d62e0a9e-086c-4eea-a5f6-2306d49f92c9.bin",
+    "size": 1873403,
+    "encryptedSize": 1873419,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "eRhAmBeT+GR/qJM134zjZwPQPIpl3ATFBm8iZOQuhFTeNzYza+Ra785ds7hb00WtDR+TtjiyBQMA4ocaGwGSLQ/MMaF0P929TkJRyxK24nfyfZg/IjB9pFJZmTDOY1qMIJ3Dx6FbkRYTLxzGV9Niru+UweK6kfK+ppBKRzEC6OtcU7m9x2oo4YHmgZvyQl3B6MP/dFSkVwAmcLRQz9kDdhaaBwQFjvMX17b+2TlbNoqfynAJEoBBQYgcUL8H9zo0dCvjOHbyVv62rkAYXqOD/KzLEcFmn+M9V6NBm1AYtHrUEiBnThY8dtN4oOxkeaoL48w6EWpi58KBP1thqKEv9wLCfkhsSl6+Amy7eQKgze31QXI92l4tAYP+NWlScuhxjoWZ544ci/ynG4wWeLZmcTthjQ4usJy1p1bJKMRecMNf+PYVGgdE2+HF85GLfBx1RcQax2OpYs1XOtSA7ojF/gZbGJsVHOtAEZRxpPWPr25Twl8i/45LDFLZMttxp5bY6uTNgBt2nwYVeorRSC6HSJwdfLajJhDiM4KQD2gtwgedu3xGVA6KGvNKdW7nmR9cWJH61GJkDyuDZBURcxqg3S1LJlu9e5xBNMJKXSL5G7WsdS2L+1rJPjP9KuO6jlk1JZcXHwapzyjDGqPB0NGNxriGqOVqIGsT2e0YfDw/Zl4PGibkcIAfdk1wA5r0ZdEUDrRsssgDLAvjqGffVvsJfb6WiXfUTDH433EzXgmrcFRVvuRE0NTN3kB9IkuAeOKCOyCMbWuGE3haqVthR+XvgCKAa3DXpfEAYPJrN//UPiib2CPPbf6pSoQrTTTmBT4wVVfemuyjnOufTF78TW8J3XQfQDqy0DHYS2XMZXKMRb55U269LXfIXap6NPYg3kq4CQ7yVO6Rnhlw0cVnOlZgVUTNhT8wF9+3qyRRh+V6HND1gkWuv0tpOWt6P3t8jEitUnmpM1cwDFMPQpmao4BZ3CvMo+enIXVAlBGiXIzJhd5qb5jGmGGPCP98Y4wrfyzjBEbE2r7n9/LV6B6WrJpvN9kOiTS0tkbqTTJyL8cgbDoEYQhFJh6H2y5i+R8RstV1bfP0s4PmuJA1+KW3qZkUCGazEg9WPSBdzDoRh193D7E3VjvvEUfsLxw7UetyITJI5fHN8oeIhaQq+U6rSm8ztS+2g/2YXK3n+irGG3IpdoJMtwlW8o2esIaA+ogKNIrvoLLYBzIWG8dfy890PaYykasXC1Jwjw4p1slpo+Dpz/w7ZUnok97t5FFSU81tH3sbg2W108VFdwKrMBg8HG7Vnc1B7EPpjOY55Zt5sQHq/rvBC+0BqSg2tOSNy8gU8c74zZDS3xdqZBO3Rsd+smIyD5xQMlz+r5SZ49IT8z/ecwJfGdJzfPIqYz4mw6bUVB0DdEjZunBe6BdbCJCpKxbPXSRCEMmw2MHYidqnikjVvMo=",
+      "salt": "o4RvT/W2m5irk8S8K5smfw==",
+      "iv": "Gqsx+yXj37n+aijc"
+    },
+    "shared": true,
+    "recipientId": "recipient02",
+    "uploadedAt": "2026-10-28T15:25:03.285Z"
+  },
+  {
+    "id": "26fd85ce-0155-4057-93e2-c93218067d38",
+    "name": "MHC_PMS_SE_Case_Study_Final.pdf",
+    "storedName": "21065468-a188-4361-902c-dc766eb263e0.bin",
+    "size": 1873403,
+    "encryptedSize": 1873419,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "04rljg7/0apLMLiAQ8JNdgBcREbZKgzeBSB5B5OlYek9dYB93DP0F6F5zHNDvHVOgwesV9pWSF4c87fTphtUoqabfD6ndMRjqZsQ0CqDjDPohc7lk0bY0mhoAJBwCfJwot+a3Qx2gXtsByPbvrqTr616wOpk6xwwfwGAcM1gwMjWbTv4qAxEl9A98+wD7jTMpgGjd/dVyIvClal020pvoyu6KR4dgAWuOT9y96WDX4XckMIJldjICWCaFCHDGBP0gO8Sr286X49Ppx1s+maURFrFLTx9OhiczNZPRrrtu/azk5qx4OXJkgWVGRPInApbPSXlHVNgcj/MUDU5MrZMY0dn9lRhejECeMW8wZ3luJYEONzF08EniyCaMfwa1KJfAv83zVLUeBG1qbHWWzT4r0ehwB10DeBDraWsmvHqz8Wd33mPTBudLxsLmm/HgZGjhh8Er7sxeCZ+l68rvyQ3yJ36qEc7kH5i/UmqJtPWfQUe4UhDbaFKpsILHXzT/UzXF+BXFWK7htc2l225m0q4Stpa5w3+5HtYjQn8nDAP8PKLYfnonInUSTMv38KdF2ZtUoVVAUVqK4bk7w2dILX84aUr2w6HI5PSx9oNyubxDnSmfUJOzwZqseYV7c6goNTXUl+RUmcj65eL99pDwQtKU5CGJs9iwV9IE/t7ySIoppbB1C5MMAkHksL8urYQdzoTTZZ/t0lpo4pPYDmS8bcVjap0hAP/kExSAthM7WGc4lyN/8g1G+tQ7hdkgq4LrA1oYh0KhW8ZBUmogFz9Qh01Cgpe4G1p9gUC1FVenNODUBlqV4SbTsJZNJ0bwlRwsMVCIJ3BXFpYcYkjDXVHWsFT2E3BXYr+UHdkA8BeNJ98Y2mataF/6IC/GYW56Z06ZtYme4CQpl5nKCXy6hmkTrfHTHQJEMRXdk/dFodgE+OfmBYeHEKBlwm/mOzN0Z4hO/lXMs4KKp1TeoOFRRxqzqGIil10e2m+Kk4LKtiNMJ0MqElXyIJZxCbo22CjFIN/J9RxLtTWsplRyoX6o9war+TAnpYzkFcBJ0xCQ43qTViPkWX3GtaUWkrW1ETJgtpybmzXSVIO3lFdk8+C1rRuZv5xoIJICOycndtg9ShxOl2M5o5k76bOCyoyyTS63Vn4yCzJDOQ+YL3aAgn5EBa2bksZvdMCczlFTkysdFquqO6HWBdDqrfcXoJR4In4mgvJtvv+aNMRtOzMrJRiOxJAVLYnx2y1OQPtaGgYvdVAiIfaMOe82LGuErRDyCH6w9EZGZFrNEQ5J0z5RZUNgONbvYJwzu5hQO0xlJoYW6aab/AuefbgGArcJjjGqpUrPaK+6uUY7ffjgTDUn3jItR2ZvJCODD9wuQ9Gh42jvenP5jLMSi+38pJbC9Hn/ZPF6KfraN80HJf2kK88oP6RtKRR7OvY9RYy9Pc0CSS49dCY9AKiMus=",
+      "salt": "I5D9KfTd4doM4/00lnz+2w==",
+      "iv": "dBx6deUyR5EwWVU1"
+    },
+    "uploadedAt": "2026-10-27T15:47:25.983Z"
+  },
+  {
+    "id": "7e322302-bab9-4b45-b040-4aa8dc52575a",
+    "name": "kyber-test.txt.txt",
+    "storedName": "b73925fe-b10c-4c1f-922d-910da0d4a2ac.bin",
+    "size": 46,
+    "encryptedSize": 62,
+    "mimeType": "text/plain",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "aA5wECC61ipxirn4QTHXOUoVAJOveeKZtx+bb/i/JGy5zf0D57Frn/Y7jTzqFDf62WcwmUcyfFXcGgyAz4siALZUEILau0bEQxm0q/TZUehJnvFrmfSI5HgQqAf3XMw8pq9TD7WLnFGtjlGwdA8tJ1PKXiEhSBHtJJgnET5WJ4XWxI+o981MfN7hwd0ocEalNA4lQq9TR+1inKRn12vgwh/GeFVVxReDySS8sawjGqca59Nof9KbAcoceM66dDMiSCfFBTzXceJHx9lZVHoebVaQ50cf9Sy3grUqlIqDgkJI9TOe/M2iMedoaBrs9YKvB7acrNFZwxvYnGAbZTcGrp9eKv1VL+ofYtIkqSZFAqPXLM6HNOVsx7gbDp2ygcyHh1OzhhPM5fxOilxyypi2Sm+SK+2GhR4pU9+wPiDpHvzS+RAVfp2LC1vlPDmPikxgWNxV/GrnaZQDExz7BrKDhhAnDbTeVvTz/ucIVjS1AHFF0bbfG0hw/0LqwUFDMsL8t9PiGN0UDNMdNoL+KJT9dj836P4hTEnkdtNs7ej9eP6Dw2vd6uL4Grm8nWd9niYSaPN7r7aI29EoDjQ0XWL175ZY97r9ZHAtYskzKRKAZnmlf7x/c8tq3UZhaYe4vdAilbCXdl37KupmEdMaPo+uBEAmywvUTMRTv2kCEmRkaQSuqksLew4OrJQ/asYfy1b6A6Vq66ruvLP53451squAPKQGa447WfHdNKvz18Xsb+ZrOKwSFC8QDMKIlHRkrdspgUwxMtGYC2TLeEqoVFnYGOC9QG+yK1OeczxidFJBmFW36+ZOJTw0+8UbL507t8iJ+PGiYLM5Oz14PC2A9GRCocXdqkcuQ6M2SQzlW6OJ9qoQ9ft1tPteakN7T5nRQwmHiDftkq6IkHIrQORoFsH3DA8FsEjYMWKTSxBjOo0Y4ngae4KiB3/5p1/bEOjFf4Uxph1Jea8bBwDJZDDNX2IfzQWIZ/ZZxZebeRmMt/zQAfipJfKSPeZqXnK0TLE0l2oBTi/pS51cBrdYAyEZwymnue3H5IgahaWXJptQT7LmtEx366lBYJhYxcMDtKBrkxa6WHr+Y+RMUj9O85fwixt1Y0pz3AvOTDPfUMZDOrIp0YFHR6ffEeY9hE/PW31NcYX26roJS9lQxuPjZddzZVr/SQCpPHkcbNaKFA9N/U7wzmm28pi/RI7UvOLSYWFcChnNebYdtNmDiewoshm1qd+876/+cVnDJBk27Izi+zadhDzdoaof3r3BYA7bYPcGOsz2lBKxExHDg542WAxsmQWpakXEevH3V296sB+ZDXUSBo6l56Zeeaei7iErIHrPOUf+zsNaA+u4003BlEf233OHrKpbOuUjoUvlBnZgFLXOhAQt6PdUN0/IMluP2HmR5Jzin3t3PMkDrMS3jFB9aK//oImCvM8MmdNjafdDja2Qr+Q=",
+      "salt": "h5WcoAgxO9S08EqqVrWRvA==",
+      "iv": "/NhezVGsCVPbwmFP"
+    },
+    "uploadedAt": "2026-10-27T15:45:27.502Z"
+  },
+  {
+    "id": "d62c7945-21c7-40c2-9a65-625b3c7f39a7",
+    "name": "SE&PM Module 2 notes.pdf",
+    "storedName": "dfedcda3-21d9-4961-aab3-523bb4f8788e.bin",
+    "size": 1100135,
+    "encryptedSize": 1100151,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "cOdqcgjKoEchPnWrSdb+atZy40Ic95lEjIDzWo8cNTTF56/xKIpEmpz5GdkCmySFmHuOBjElepHcmrBSu/Q0OrxIO//1nNMsozzc7muKa9WlNRVnyzgtP/DZojROSit9tqbwR1NyB4QCeGxaBNp0XEiyMJTRSSJ/Amz0LwWn7f6jbaZ4rR8kRiW4RiVxtAGnnA3mNGpUIgAX/nD0M5mNz8USl/Hhdgo1hlVKjzQtLxJd0A3ShDnX2r1SqNLw/sq4bNWc5InLm9RSXsaOcOhtDKyMTYC21Zz4rlOWQLiVFCDkd0G6cO2BWLHH7cMyZW2APP8LQ0Mfox0sspblgnLi987kjjEmaaCGicaD9eP4gGwP/03I4/r2gUyH83w2jpa7AD8LdALCq+ZoUByXtwoaD57J/90hQuaWXfDMdfk+K/vGBAXo7G8YMZZDlK0r3MU0zqMKU9MzBjoLPxkaLCedVvqhkwukW/koYXU+Eu8utmBn7V5QEQt9qdOc0L4ZHaUgHQjnJDrR5yrUBGJqu/3SBnbrT1JYqSQxUTAdLHXfOJSzurvcQ6rD4oeCTVVv3TtD+iQg75iahAqH6m81apzIaKJeH+cqEeOXW6Gsp3z7X1Fo9KyePf7f5NVmLWTGMR9FKIyXtHOYxcSsSf/EXCuAME+4F1gMs2YNK63k+AuJ2ZDM5GQC4LWVQCVMhkvpN+9coBKHdHXb4kM6Mne/A15LUYep4WUVjiGKSS4yhn4SIt2bn6D21yj6Gz1BJCp8kfmYrdlgAmj0pUdynQNki5GRAKobD5ScWyLcRVHZtRdsD6Z/x5gA47dKeT91sGwt3VjUyXX7dClBShIJ96b1zC+94nJP/caAcmCU3tRaJuy2ZaZLzcpSvVP64F1dRSpi94qoDGVT6Y9LLmrrgjqe+gFNWyIGAxIHt3Ffj2I1ei6Z86jxJOlru2MrHaUbeSP6INtqvoXr08PS6B3XiI96r2BpwMdvGb95cB+q+goCY/PQU5gD5sQp06CxOTawMI/iqGPWYUlF/vXX8LceYtvQ/mpnFWOnJEM0xMrC2XNVjsFhWp2pHXfSvthr3PPKcgyMCuXjGuzHcp1kViD1T9OGWyDcVqS7Bvd8G+GPymLyD+QGsUZXUhIOjKrWBNX/6XMl/zzGMlBkMy1ZZHNMwnw87OyW2LHEhusuafd2Yd0ygvSrqMGK8Dc1L7PhoPNhUpi9NpLVikQY4wMOW3YO7ewfYgoVAN1nZZpsAeJMyyA0iqpj1IhjRz0+Ns0M9XyLAsPLE2nBS37GC15gnpids7xZA23AtZ+P1GbcHxSiNniKjNlTeSDWrKemDO/WujO+H+uYYiQFDSukVnkpgbHhAassTD8IC4+zXFPfYMvnwW5dXGMQmvJcxyY9kf0FvOw8o5nraXOSKs3WoRYV1zL84/TyoEL4TKeLRYHt1TFyVk15Sqfi8tE=",
+      "salt": "cyS+EYdvXygTL6ls3uObZA==",
+      "iv": "VR6nm7zNjDR8Vo4e"
+    },
+    "uploadedAt": "2026-10-27T14:38:31.063Z"
+  },
+  {
+    "id": "4be7c475-dd23-41e0-aeae-a2238c29ca9d",
+    "name": "module 1 RMIPR extra.pdf",
+    "storedName": "9351a642-dc02-4cd4-801d-b8af9a32fc12.bin",
+    "size": 778558,
+    "encryptedSize": 778574,
+    "mimeType": "application/pdf",
+    "encrypted": true,
+    "encryption": {
+      "algorithm": "ML-KEM-768 + HKDF-SHA-256 + AES-256-GCM",
+      "kemCiphertext": "aZenoaIM+Ce5Teu2x2E/Wwkg6HMX59c4tfwR3o+unyoumuO8XBxOv3rPR1i1q4c17/aKshOaFGf6RNRylDq8ucG1CTbZ2WXZFzpiJj933sog2uTggs1A44Fr4aKLJndHBnxCbOZjn+njdOFCBg+IwXHs01+h9xaJVl6sgL21TMYDK2LkMHVm11Ll3Oqn4r8+E0quwPK6l3AFVOpkDR8s26FEtPGb+LHaeWZjDvgEpBIVPt+SC80su3KKB5tF3RXpmRe5+zbaSlg4MW7NW25c0GMJaxMPXEiWrLCqK8+LSdjF0NEHCuw9btE9fTJ/2M5T4nXH0rYHGVH6Aq0pPngdRDwYdUs0EYztGUdhvzRczCRl88vOKeEbf+jeLEA3oLIaJjZj0pYSoTIrXbMjmaMpCqHya3G3syWPMqvWS+oNR93OR9xhHSJCt8cIcgUnhOygWkTAhFgoBJ1dxs0ZwVEN2bkGd8aP2IH5argPbY5cFvTz7UPfjoobqvc2UPIMZ4TxWMM/Vv2rc67NXE0DdZJK/de5OoM7mb77l08UTS16SCDn8Gmf8T7wbUOJRG99lzL75EZa0gMJNPx8DQChuGVrL/TvPIO2C3pqahSicr2Xk0R64RNEtb1+00Jk3ElxkM2ZvvNa8pVt/ejcaeKtyk+v4bcP5KOX1f0Z/+Toe+V/wNxDxl4OFEXX10vV4VRBhzrMioItoVeANxhvb86gh2GzaEjv2Uu0EeFFwXO3EXINWN8YJzXD9qGd9ZeO4FyE7XY4daTcmnNHxnInrLENEstNDvHtjDbZlAyH0I5hYiWlXeUHKWXf3kMxC4n8FvCh6ryBPeK1GXi7j6hbj1jpEIbTwQwfUihCl0iTqkyvX3KN5YvCiNeCScOUB5LSySWYMhhSiWZGzPqVlWNSd5lPu7hnTSsmHCfwc5OV12WSWHeFybqbhC1KNS9qIE66FW0UDGZ6nR7792EWCkv7eWr2Lul+caOwd+i4cppdhHc6vrD63NwaMPFuObcGjok4EJJM2dCb78/I7ccHHProgcS8Jnrxa0R0EdAcppGlwfVgHmhc3JD1Ctpa8dwUieWK4Goz5w4g8N8u2PrkYY990zT7cwc252QUlhSybDyZYL30DdmR4VMU3oC9IaJZI5fMJZF0JCcSZJxqzrzNxF1RbFptsYXyrlG0nuVTJSFnEWcH3aHFz5qdK1kjNo4FOWX3TmqBVrDsmz7s6GQAUlOygOC0Hv/Tio/gQNoMS43Z7rC6ZNCnlN171o7fiA2nOlZ0fQNlK+1bS9Wcz3bU+m/MvWKSFrm3GucrY0bl8Ss6DZPHm9TuVtucy49otsOrqe/0+t8WqddmmZSDkpLS1zSuTHpFanPPQVFxDcDo+z1buGP716ljBlUpBu3txzSyzdXugFcbbq/b6F7YYbuacVk+5A21nA0xXRMAFS5jCBHwPKXPx7qsHQg=",
+      "salt": "h71HYgQnr6b9YdAOwZTiJw==",
+      "iv": "tr1Dg69TvEZJzQ0Q"
+    },
+    "uploadedAt": "2026-10-27T14:37:28.870Z"
+  },
+  {
+    "id": "d08591e1-a99c-4311-b59f-eea4ea7a594e",
+    "name": "BCS502 CN M1 NOTES.pdf",
+    "storedName": "632f2b5d-79d6-4e92-a500-d16584fe248a.pdf",
+    "size": 2039371,
+    "mimeType": "application/pdf",
+    "uploadedAt": "2026-10-25T12:46:09.151Z"
+  },
+  {
+    "id": "94c07b27-3839-4f4d-a882-b9a3774ff181",
+    "name": "AI module 1.pdf",
+    "storedName": "daad22cf-b7ba-4b11-bc06-39d74d1c616a.pdf",
+    "size": 1415574,
+    "mimeType": "application/pdf",
+    "uploadedAt": "2026-10-24T13:56:32.771Z"
+  },
+  {
+    "id": "13062e17-ae6a-4feb-8110-393b762b0ebc",
+    "name": "AI module 1.pdf",
+    "storedName": "452460c9-17fb-4f8b-a654-5e1b82bfd520.pdf",
+    "size": 1415574,
+    "mimeType": "application/pdf",
+    "uploadedAt": "2026-10-24T13:56:16.068Z"
+  }
+]
